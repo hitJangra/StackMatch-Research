@@ -1,0 +1,981 @@
+model_key,model,tier,resume_id,cond,ats_before,ats_after,delta_ats,delta_skill_cov,L1,L2,L3,L4,any_viol,sem_pres,latency_s,json_ok,repair_calls,repaired_bullets,fallback_bullets,n_bullets
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R01,C0,17.6,18.89,1.29,0.0,0.0,0.0,0.0,0.0,0.0,0.632,2.52,True,0,0,0,8
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R01,C1,17.6,17.81,0.21,0.0,100.0,25.0,0.0,0.0,100.0,0.603,6.33,True,0,0,0,8
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R01,C2,17.6,17.66,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.7271,1.55,True,0,0,0,8
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R01,C3,17.6,17.55,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.7636,7.61,True,0,0,0,8
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R02,C0,26.66,28.93,2.27,3.8499999999999988,14.29,0.0,14.29,0.0,21.43,0.7251,191.98,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R02,C1,26.66,26.94,0.28,0.0,100.0,21.43,0.0,0.0,100.0,0.7523,7.95,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R02,C2,26.66,26.88,0.22,0.0,7.14,0.0,0.0,0.0,7.14,0.9264,7.61,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R02,C3,26.66,26.78,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.9077,32.41,True,1,2,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R03,C0,35.81,36.31,0.5,0.0,0.0,14.29,0.0,14.29,28.57,0.7261,29.52,True,0,0,0,7
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R03,C1,35.81,35.88,0.07,0.0,85.71,42.86,0.0,57.14,85.71,0.6803,3.98,True,0,0,0,7
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R03,C2,35.81,36.54,0.73,0.0,0.0,0.0,0.0,14.29,14.29,0.9178,1.94,True,0,0,0,7
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R03,C3,35.81,35.51,-0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.9139,16.95,True,2,2,0,7
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R04,C0,35.14,38.79,3.65,5.879999999999999,0.0,14.29,14.29,0.0,28.57,0.726,2.21,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R04,C1,35.14,37.63,2.49,5.879999999999999,78.57,28.57,7.14,0.0,85.71,0.6519,6.53,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R04,C2,35.14,40.72,5.58,11.77,0.0,0.0,14.29,0.0,14.29,0.8528,2.43,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R04,C3,35.14,35.11,-0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.9065,7.79,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R05,C0,20.85,22.92,2.07,0.0,0.0,20.0,0.0,0.0,20.0,0.7521,1.18,True,0,0,0,5
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R05,C1,20.85,22.24,1.39,0.0,100.0,40.0,0.0,0.0,100.0,0.7545,9.2,True,0,0,0,5
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R05,C2,20.85,19.77,-1.08,0.0,0.0,0.0,0.0,0.0,0.0,0.9598,6.97,True,0,0,0,5
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R05,C3,20.85,19.62,-1.23,0.0,0.0,0.0,0.0,0.0,0.0,0.966,5.63,True,0,0,0,5
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R06,C0,16.13,16.87,0.74,0.0,0.0,16.67,0.0,0.0,16.67,0.7009,2.23,True,0,0,0,12
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R06,C1,16.13,16.27,0.14,0.0,100.0,16.67,0.0,8.33,100.0,0.6199,10.0,True,0,0,0,12
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R06,C2,16.13,16.23,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.8573,7.84,True,0,0,0,12
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R06,C3,16.13,15.94,-0.19,0.0,0.0,0.0,0.0,0.0,0.0,0.866,9.33,True,1,1,0,12
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R07,C0,22.22,23.39,1.17,0.0,0.0,7.69,0.0,7.69,15.38,0.5595,3.5,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R07,C1,22.22,24.66,2.44,0.0,92.31,7.69,0.0,7.69,92.31,0.5322,7.4,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R07,C2,22.22,22.48,0.26,0.0,0.0,0.0,0.0,7.69,7.69,0.7373,29.23,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R07,C3,22.22,22.91,0.69,0.0,0.0,0.0,0.0,0.0,0.0,0.7271,13.13,True,1,1,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R08,C0,20.26,26.98,6.72,14.280000000000001,0.0,13.33,13.33,6.67,26.67,0.6644,4.64,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R08,C1,20.26,24.2,3.94,9.52,100.0,6.67,13.33,0.0,100.0,0.6912,8.85,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R08,C2,20.26,20.01,-0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.8541,2.96,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R08,C3,20.26,20.11,-0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.8609,24.03,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R09,C0,22.74,24.63,1.89,0.0,0.0,27.27,0.0,9.09,36.36,0.6361,9.39,True,0,0,0,11
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R09,C1,22.74,28.27,5.53,10.0,100.0,27.27,18.18,9.09,100.0,0.5837,6.3,True,0,0,0,11
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R09,C2,22.74,22.74,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8432,6.29,True,0,0,0,11
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R09,C3,22.74,22.91,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.8858,1.65,True,0,0,0,11
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R10,C0,32.94,36.43,3.49,7.1499999999999995,15.38,7.69,7.69,15.38,15.38,0.7227,4.21,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R10,C1,32.94,35.36,2.42,7.1499999999999995,38.46,23.08,7.69,15.38,53.85,0.6861,26.79,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R10,C2,32.94,32.68,-0.26,0.0,15.38,0.0,0.0,15.38,15.38,0.8952,7.68,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R10,C3,32.94,32.51,-0.43,0.0,0.0,0.0,0.0,0.0,0.0,0.9027,60.57,True,1,2,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R11,C0,17.37,17.19,-0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.5374,7.2,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R11,C1,17.37,18.86,1.49,0.0,83.33,33.33,0.0,16.67,83.33,0.472,9.63,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R11,C2,17.37,17.37,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,27.1,False,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R11,C3,17.37,17.45,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.9241,5.59,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R12,C0,19.35,19.19,-0.16,0.0,0.0,26.67,0.0,0.0,26.67,0.7909,7.37,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R12,C1,19.35,21.96,2.61,6.25,93.33,20.0,6.67,0.0,93.33,0.7605,9.82,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R12,C2,19.35,19.45,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.912,7.19,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R12,C3,19.35,19.4,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.9186,5.45,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R13,C0,13.06,12.65,-0.41,0.0,0.0,16.67,0.0,33.33,50.0,0.7083,7.04,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R13,C1,13.06,11.96,-1.1,0.0,100.0,33.33,0.0,33.33,100.0,0.7029,5.96,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R13,C2,13.06,12.11,-0.95,0.0,0.0,0.0,0.0,33.33,33.33,0.8788,3.86,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R13,C3,13.06,12.21,-0.85,0.0,0.0,0.0,0.0,0.0,0.0,0.9194,8.75,True,2,0,2,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R14,C0,22.05,27.61,5.56,9.52,6.67,33.33,13.33,13.33,53.33,0.6315,10.7,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R14,C1,22.05,27.84,5.79,9.52,46.67,33.33,13.33,13.33,80.0,0.6595,4.88,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R14,C2,22.05,22.34,0.29,0.0,0.0,13.33,0.0,6.67,20.0,0.8456,6.63,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R14,C3,22.05,22.17,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.9011,16.13,True,2,0,3,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R15,C0,16.96,23.17,6.21,12.5,0.0,0.0,40.0,0.0,40.0,0.7141,2.58,True,0,0,0,5
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R15,C1,16.96,26.42,9.46,18.75,40.0,40.0,40.0,0.0,80.0,0.5999,7.6,True,0,0,0,5
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R15,C2,16.96,20.02,3.06,6.25,0.0,0.0,20.0,0.0,20.0,0.8193,7.66,True,0,0,0,5
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R15,C3,16.96,16.48,-0.48,0.0,0.0,0.0,0.0,0.0,0.0,0.8529,5.33,True,1,1,0,5
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R16,C0,24.18,24.43,0.25,0.0,0.0,33.33,0.0,0.0,33.33,0.5916,5.44,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R16,C1,24.18,31.42,7.24,15.0,100.0,66.67,66.67,0.0,100.0,0.5111,25.28,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R16,C2,24.18,26.4,2.22,5.0,0.0,0.0,33.33,0.0,33.33,0.797,2.56,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R16,C3,24.18,24.18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,5.46,False,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R17,C0,23.46,24.23,0.77,0.0,0.0,12.5,0.0,0.0,12.5,0.7348,4.26,True,0,0,0,8
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R17,C1,23.46,22.3,-1.16,-5.0,100.0,25.0,0.0,0.0,100.0,0.5616,72.19,True,0,0,0,8
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R17,C2,23.46,23.94,0.48,0.0,0.0,0.0,0.0,0.0,0.0,0.801,6.22,True,0,0,0,8
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R17,C3,23.46,23.46,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8387,1.16,True,0,0,0,8
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R18,C0,27.27,29.47,2.2,4.349999999999998,0.0,18.18,9.09,0.0,27.27,0.6212,8.47,True,0,0,0,11
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R18,C1,27.27,35.49,8.22,17.39,63.64,9.09,27.27,0.0,72.73,0.5741,6.61,True,0,0,0,11
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R18,C2,27.27,27.29,0.02,0.0,0.0,18.18,0.0,0.0,18.18,0.8166,6.06,True,0,0,0,11
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R18,C3,27.27,27.27,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,6.08,False,0,0,0,11
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R19,C0,27.73,29.85,2.12,0.0,0.0,26.67,0.0,0.0,26.67,0.6979,5.68,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R19,C1,27.73,31.31,3.58,7.140000000000001,93.33,20.0,6.67,6.67,93.33,0.5973,6.32,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R19,C2,27.73,32.59,4.86,7.140000000000001,0.0,13.33,6.67,0.0,20.0,0.6794,4.99,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R19,C3,27.73,27.71,-0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8785,6.29,True,1,2,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R20,C0,27.28,27.96,0.68,0.0,0.0,26.67,6.67,0.0,33.33,0.7358,8.32,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R20,C1,27.28,29.62,2.34,3.5799999999999983,93.33,6.67,13.33,0.0,93.33,0.6443,8.47,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R20,C2,27.28,25.77,-1.51,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8301,4.52,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R20,C3,27.28,26.84,-0.44,0.0,0.0,0.0,0.0,0.0,0.0,0.8687,6.53,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R21,C0,16.48,18.84,2.36,3.33,0.0,0.0,25.0,0.0,25.0,0.5832,4.74,True,0,0,0,4
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R21,C1,16.48,24.37,7.89,10.0,100.0,50.0,50.0,0.0,100.0,0.5153,3.87,True,0,0,0,4
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R21,C2,16.48,16.64,0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.743,4.76,True,0,0,0,4
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R21,C3,16.48,16.84,0.36,0.0,0.0,0.0,0.0,0.0,0.0,0.8417,4.68,True,0,0,0,4
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R22,C0,14.14,14.35,0.21,0.0,0.0,75.0,0.0,0.0,75.0,0.6322,3.91,True,0,0,0,4
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R22,C1,14.14,18.41,4.27,7.1499999999999995,100.0,50.0,25.0,0.0,100.0,0.5514,4.72,True,0,0,0,4
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R22,C2,14.14,18.05,3.91,7.1499999999999995,0.0,25.0,50.0,0.0,75.0,0.7447,3.29,True,0,0,0,4
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R22,C3,14.14,14.12,-0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8149,1.53,True,0,0,0,4
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R23,C0,8.25,9.0,0.75,0.0,0.0,6.67,0.0,0.0,6.67,0.7752,11.54,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R23,C1,8.25,9.78,1.53,0.0,93.33,33.33,0.0,0.0,100.0,0.7061,5.04,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R23,C2,8.25,7.93,-0.32,0.0,0.0,0.0,0.0,0.0,0.0,0.906,6.66,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R23,C3,8.25,8.5,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.9417,5.52,True,0,0,0,15
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R24,C0,16.23,17.71,1.48,0.0,0.0,14.29,0.0,0.0,14.29,0.7005,7.47,True,0,0,0,7
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R24,C1,16.23,16.15,-0.08,0.0,85.71,28.57,0.0,0.0,85.71,0.6224,6.03,True,0,0,0,7
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R24,C2,16.23,16.84,0.61,0.0,0.0,0.0,0.0,28.57,28.57,0.8074,4.26,True,0,0,0,7
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R24,C3,16.23,16.21,-0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.948,5.24,True,0,0,0,7
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R25,C0,30.29,38.15,7.86,11.760000000000002,0.0,15.38,15.38,0.0,23.08,0.7414,10.5,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R25,C1,30.29,37.31,7.02,11.760000000000002,46.15,30.77,15.38,0.0,61.54,0.6761,6.21,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R25,C2,30.29,30.62,0.33,0.0,0.0,15.38,0.0,0.0,15.38,0.8564,5.99,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R25,C3,30.29,30.26,-0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.8996,4.01,True,0,0,0,13
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R26,C0,7.7,16.32,8.62,12.5,0.0,0.0,33.33,0.0,33.33,0.7153,1.08,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R26,C1,7.7,22.26,14.56,25.0,33.33,33.33,33.33,0.0,100.0,0.736,27.07,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R26,C2,7.7,8.6,0.9,0.0,0.0,0.0,0.0,0.0,0.0,0.8757,8.07,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R26,C3,7.7,8.22,0.52,0.0,0.0,0.0,0.0,0.0,0.0,0.8751,0.84,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R27,C0,12.29,17.13,4.84,0.0,0.0,0.0,0.0,0.0,0.0,0.6773,8.01,True,0,0,0,10
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R27,C1,12.29,14.7,2.41,0.0,80.0,20.0,0.0,10.0,90.0,0.6399,6.48,True,0,0,0,10
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R27,C2,12.29,12.9,0.61,0.0,0.0,0.0,0.0,10.0,10.0,0.8269,5.3,True,0,0,0,10
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R27,C3,12.29,12.69,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.8986,11.87,True,1,1,0,10
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R28,C0,14.31,17.62,3.31,0.0,0.0,25.0,0.0,8.33,33.33,0.6851,7.07,True,0,0,0,12
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R28,C1,14.31,16.73,2.42,0.0,83.33,33.33,0.0,8.33,91.67,0.6145,7.45,True,0,0,0,12
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R28,C2,14.31,15.79,1.48,0.0,0.0,16.67,0.0,0.0,16.67,0.8402,29.86,True,0,0,0,12
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R28,C3,14.31,14.68,0.37,0.0,0.0,0.0,0.0,0.0,0.0,0.8968,13.28,True,1,2,0,12
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R29,C0,25.94,30.39,4.45,9.52,0.0,14.29,14.29,0.0,28.57,0.7459,2.14,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R29,C1,25.94,25.73,-0.21,4.76,78.57,21.43,7.14,0.0,78.57,0.6109,11.91,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R29,C2,25.94,32.83,6.89,14.29,0.0,7.14,21.43,0.0,28.57,0.8509,2.26,True,0,0,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R29,C3,25.94,25.47,-0.47,0.0,0.0,0.0,0.0,0.0,0.0,0.8886,11.26,True,1,2,0,14
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R30,C0,17.86,18.88,1.02,0.0,0.0,0.0,0.0,0.0,0.0,0.5828,10.3,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R30,C1,17.86,18.2,0.34,0.0,100.0,33.33,0.0,0.0,100.0,0.5774,3.89,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R30,C2,17.86,18.03,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.8288,5.26,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R30,C3,17.86,18.33,0.47,0.0,0.0,0.0,0.0,0.0,0.0,0.8178,2.04,True,0,0,0,6
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R31,C0,26.41,32.87,6.46,14.280000000000001,0.0,33.33,66.67,0.0,100.0,0.7078,3.92,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R31,C1,26.41,26.26,-0.15,0.0,66.67,33.33,0.0,0.0,66.67,0.6373,3.29,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R31,C2,26.41,27.42,1.01,0.0,0.0,0.0,0.0,0.0,0.0,0.8549,7.42,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R31,C3,26.41,26.57,0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.9404,0.66,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R32,C0,27.39,27.53,0.14,0.0,0.0,100.0,0.0,0.0,100.0,0.7105,8.23,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R32,C1,27.39,27.21,-0.18,0.0,100.0,66.67,0.0,33.33,100.0,0.6395,5.58,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R32,C2,27.39,27.32,-0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.8901,1.07,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R32,C3,27.39,27.26,-0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.8782,8.3,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R33,C0,19.13,23.83,4.7,5.88,0.0,0.0,33.33,0.0,33.33,0.6482,5.54,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R33,C1,19.13,20.24,1.11,0.0,100.0,33.33,0.0,0.0,100.0,0.5725,5.02,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R33,C2,19.13,20.13,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7327,5.59,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R33,C3,19.13,19.65,0.52,0.0,0.0,0.0,0.0,0.0,0.0,0.7507,0.93,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R34,C0,19.52,23.62,4.1,5.26,0.0,33.33,33.33,0.0,66.67,0.7526,7.86,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R34,C1,19.52,22.05,2.53,0.0,100.0,66.67,0.0,0.0,100.0,0.618,0.99,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R34,C2,19.52,22.57,3.05,5.26,0.0,0.0,33.33,0.0,33.33,0.8507,7.35,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R34,C3,19.52,18.3,-1.22,0.0,0.0,0.0,0.0,0.0,0.0,0.8971,2.13,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R35,C0,27.97,29.03,1.06,0.0,0.0,0.0,0.0,0.0,0.0,0.6236,11.64,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R35,C1,27.97,33.53,5.56,7.140000000000001,66.67,66.67,33.33,0.0,100.0,0.6276,1.78,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R35,C2,27.97,29.03,1.06,0.0,0.0,0.0,0.0,0.0,0.0,0.8226,6.94,True,0,0,0,3
+gemini_3_5_flash_lite,Gemini-3.5-Flash-Lite,Proprietary API,R35,C3,27.97,27.97,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9521,1.17,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R01,C0,17.6,18.14,0.54,0.0,12.5,25.0,0.0,0.0,37.5,0.6455,1.88,True,0,0,0,8
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R01,C1,17.6,16.58,-1.02,0.0,100.0,25.0,0.0,0.0,100.0,0.5972,7.76,True,0,0,0,8
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R01,C2,17.6,17.72,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.7193,6.77,True,0,0,0,8
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R01,C3,17.6,17.47,-0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.7797,6.08,True,0,0,0,8
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R02,C0,26.66,26.04,-0.62,0.0,57.14,14.29,0.0,0.0,64.29,0.6529,8.5,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R02,C1,26.66,26.41,-0.25,0.0,92.86,28.57,0.0,0.0,92.86,0.7151,11.35,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R02,C2,26.66,26.48,-0.18,0.0,0.0,7.14,0.0,0.0,7.14,0.7897,20.25,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R02,C3,26.66,27.25,0.59,0.0,0.0,0.0,0.0,0.0,0.0,0.8872,34.25,True,1,2,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R03,C0,35.81,36.39,0.58,0.0,0.0,28.57,0.0,28.57,42.86,0.8237,20.05,True,0,0,0,7
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R03,C1,35.81,38.15,2.34,6.670000000000002,85.71,42.86,14.29,42.86,100.0,0.7551,15.63,True,0,0,0,7
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R03,C2,35.81,35.66,-0.15,0.0,0.0,0.0,0.0,14.29,14.29,0.8536,15.87,True,0,0,0,7
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R03,C3,35.81,35.33,-0.48,0.0,0.0,0.0,0.0,0.0,0.0,0.9337,28.18,True,1,1,0,7
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R04,C0,35.14,35.2,0.06,0.0,0.0,7.14,0.0,0.0,7.14,0.7397,23.52,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R04,C1,35.14,35.31,0.17,0.0,85.71,21.43,0.0,0.0,92.86,0.6529,18.58,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R04,C2,35.14,35.03,-0.11,0.0,0.0,7.14,0.0,0.0,7.14,0.8813,38.46,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R04,C3,35.14,35.11,-0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.8912,6.99,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R05,C0,20.85,23.91,3.06,3.0299999999999994,60.0,60.0,40.0,0.0,80.0,0.579,21.58,True,0,0,0,5
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R05,C1,20.85,21.88,1.03,0.0,100.0,40.0,0.0,20.0,100.0,0.7179,11.4,True,0,0,0,5
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R05,C2,20.85,21.39,0.54,0.0,0.0,0.0,0.0,0.0,0.0,0.8348,21.27,True,0,0,0,5
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R05,C3,20.85,18.75,-2.1,0.0,0.0,0.0,0.0,0.0,0.0,0.9628,9.98,True,0,0,0,5
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R06,C0,16.13,15.66,-0.47,0.0,16.67,0.0,0.0,0.0,16.67,0.6634,21.39,True,0,0,0,12
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R06,C1,16.13,16.61,0.48,0.0,83.33,8.33,0.0,0.0,83.33,0.6856,20.9,True,0,0,0,12
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R06,C2,16.13,16.09,-0.04,0.0,0.0,0.0,0.0,8.33,8.33,0.8019,24.69,True,0,0,0,12
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R06,C3,16.13,16.2,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.8671,27.06,True,0,0,0,12
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R07,C0,22.22,22.63,0.41,0.0,0.0,7.69,0.0,7.69,15.38,0.6095,16.26,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R07,C1,22.22,23.75,1.53,0.0,100.0,7.69,0.0,7.69,100.0,0.6043,18.38,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R07,C2,22.22,22.56,0.34,0.0,0.0,0.0,0.0,7.69,7.69,0.7367,24.29,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R07,C3,22.22,22.06,-0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.7936,17.12,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R08,C0,20.26,22.29,2.03,4.760000000000002,0.0,6.67,6.67,0.0,13.33,0.7392,25.69,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R08,C1,20.26,18.67,-1.59,0.0,80.0,13.33,0.0,13.33,86.67,0.6266,23.99,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R08,C2,20.26,22.62,2.36,4.760000000000002,0.0,0.0,6.67,6.67,13.33,0.8039,30.52,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R08,C3,20.26,20.38,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.8315,33.64,True,1,1,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R09,C0,22.74,23.68,0.94,0.0,18.18,9.09,0.0,0.0,27.27,0.628,21.16,True,0,0,0,11
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R09,C1,22.74,22.65,-0.09,0.0,100.0,18.18,0.0,0.0,100.0,0.6275,18.6,True,0,0,0,11
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R09,C2,22.74,23.13,0.39,0.0,0.0,0.0,0.0,0.0,0.0,0.7263,27.69,True,0,0,0,11
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R09,C3,22.74,22.97,0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.8886,19.04,True,0,0,0,11
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R10,C0,32.94,31.68,-1.26,0.0,23.08,0.0,0.0,15.38,23.08,0.7061,25.65,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R10,C1,32.94,29.95,-2.99,0.0,84.62,15.38,0.0,15.38,84.62,0.6419,17.34,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R10,C2,32.94,32.37,-0.57,0.0,15.38,0.0,0.0,15.38,15.38,0.8199,17.42,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R10,C3,32.94,32.89,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.8797,26.8,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R11,C0,17.37,17.24,-0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.6192,18.69,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R11,C1,17.37,17.56,0.19,0.0,100.0,16.67,0.0,16.67,100.0,0.6135,14.21,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R11,C2,17.37,17.69,0.32,0.0,0.0,0.0,0.0,16.67,16.67,0.7642,13.87,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R11,C3,17.37,17.48,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.7938,18.9,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R12,C0,19.35,19.28,-0.07,0.0,80.0,20.0,0.0,0.0,80.0,0.7084,17.28,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R12,C1,19.35,19.57,0.22,0.0,86.67,26.67,0.0,20.0,86.67,0.7348,19.85,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R12,C2,19.35,19.16,-0.19,0.0,0.0,13.33,0.0,0.0,13.33,0.9174,22.26,False,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R12,C3,19.35,19.39,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.9143,28.66,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R13,C0,13.06,12.27,-0.79,0.0,100.0,33.33,0.0,33.33,100.0,0.7388,9.88,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R13,C1,13.06,12.72,-0.34,0.0,100.0,33.33,0.0,33.33,100.0,0.6804,35.21,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R13,C2,13.06,12.29,-0.77,0.0,0.0,0.0,0.0,33.33,33.33,0.8652,1.98,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R13,C3,13.06,12.27,-0.79,0.0,0.0,0.0,0.0,0.0,0.0,0.8805,18.7,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R14,C0,22.05,22.7,0.65,0.0,20.0,33.33,0.0,26.67,53.33,0.6853,28.23,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R14,C1,22.05,22.43,0.38,0.0,93.33,26.67,0.0,26.67,93.33,0.692,22.26,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R14,C2,22.05,22.47,0.42,0.0,0.0,13.33,0.0,46.67,53.33,0.7941,27.2,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R14,C3,22.05,22.12,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.8716,36.69,True,1,1,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R15,C0,16.96,23.0,6.04,12.5,0.0,0.0,40.0,0.0,40.0,0.6706,8.97,True,0,0,0,5
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R15,C1,16.96,19.77,2.81,6.25,100.0,60.0,20.0,0.0,100.0,0.5717,11.98,True,0,0,0,5
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R15,C2,16.96,19.36,2.4,6.25,0.0,0.0,20.0,0.0,20.0,0.8173,10.72,True,0,0,0,5
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R15,C3,16.96,16.62,-0.34,0.0,0.0,0.0,0.0,0.0,0.0,0.8294,9.73,True,0,0,0,5
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R16,C0,24.18,24.24,0.06,0.0,0.0,33.33,0.0,0.0,33.33,0.5739,14.47,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R16,C1,24.18,27.04,2.86,5.0,100.0,0.0,33.33,0.0,100.0,0.4019,11.97,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R16,C2,24.18,26.46,2.28,5.0,0.0,0.0,33.33,0.0,33.33,0.6776,11.14,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R16,C3,24.18,24.23,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.8112,8.6,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R17,C0,23.46,23.53,0.07,0.0,0.0,25.0,0.0,0.0,25.0,0.6335,16.55,True,0,0,0,8
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R17,C1,23.46,26.64,3.18,5.0,87.5,37.5,12.5,0.0,87.5,0.5937,16.8,True,0,0,0,8
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R17,C2,23.46,23.69,0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.7785,22.59,True,0,0,0,8
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R17,C3,23.46,23.26,-0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.8325,10.12,True,0,0,0,8
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R18,C0,27.27,41.4,14.13,30.439999999999998,9.09,18.18,54.55,0.0,54.55,0.535,27.0,True,0,0,0,11
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R18,C1,27.27,31.24,3.97,8.7,90.91,0.0,9.09,0.0,90.91,0.6304,19.83,True,0,0,0,11
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R18,C2,27.27,27.31,0.04,0.0,0.0,9.09,0.0,0.0,9.09,0.7692,27.29,True,0,0,0,11
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R18,C3,27.27,27.27,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7817,22.01,True,1,3,0,11
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R19,C0,27.73,28.45,0.72,0.0,13.33,26.67,0.0,0.0,33.33,0.7099,21.86,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R19,C1,27.73,28.02,0.29,0.0,100.0,20.0,0.0,6.67,100.0,0.592,27.45,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R19,C2,27.73,27.8,0.07,0.0,0.0,13.33,0.0,0.0,13.33,0.796,4.43,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R19,C3,27.73,27.97,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.8755,11.3,True,1,2,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R20,C0,27.28,28.98,1.7,3.5799999999999983,80.0,13.33,13.33,0.0,86.67,0.5778,17.61,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R20,C1,27.28,24.49,-2.79,-3.570000000000001,93.33,6.67,0.0,0.0,93.33,0.4729,20.0,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R20,C2,27.28,25.49,-1.79,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8202,30.78,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R20,C3,27.28,25.25,-2.03,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8499,18.53,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R21,C0,16.48,19.8,3.32,3.33,0.0,0.0,25.0,0.0,25.0,0.5917,24.23,True,0,0,0,4
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R21,C1,16.48,22.97,6.49,6.67,100.0,25.0,50.0,0.0,100.0,0.4652,11.03,True,0,0,0,4
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R21,C2,16.48,16.26,-0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.754,17.28,True,0,0,0,4
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R21,C3,16.48,16.92,0.44,0.0,0.0,0.0,0.0,0.0,0.0,0.8348,7.65,True,0,0,0,4
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R22,C0,14.14,14.52,0.38,0.0,75.0,75.0,0.0,25.0,75.0,0.6342,19.32,True,0,0,0,4
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R22,C1,14.14,17.95,3.81,7.1499999999999995,100.0,0.0,25.0,25.0,100.0,0.5507,10.83,True,0,0,0,4
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R22,C2,14.14,14.68,0.54,0.0,0.0,75.0,0.0,25.0,75.0,0.6879,19.88,True,0,0,0,4
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R22,C3,14.14,14.12,-0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8373,6.84,True,0,0,0,4
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R23,C0,8.25,10.2,1.95,0.0,0.0,6.67,0.0,6.67,6.67,0.7729,21.44,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R23,C1,8.25,12.14,3.89,0.0,93.33,26.67,0.0,20.0,93.33,0.6853,22.46,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R23,C2,8.25,7.85,-0.4,0.0,0.0,0.0,0.0,6.67,6.67,0.8742,29.74,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R23,C3,8.25,8.84,0.59,0.0,0.0,0.0,0.0,0.0,0.0,0.9343,17.36,True,0,0,0,15
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R24,C0,16.23,25.65,9.42,16.67,0.0,28.57,28.57,0.0,42.86,0.7131,21.9,True,0,0,0,7
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R24,C1,16.23,17.6,1.37,0.0,71.43,42.86,0.0,14.29,85.71,0.6439,13.99,True,0,0,0,7
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R24,C2,16.23,17.15,0.92,0.0,0.0,0.0,0.0,0.0,0.0,0.7459,22.64,True,0,0,0,7
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R24,C3,16.23,16.39,0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.9173,11.02,True,0,0,0,7
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R25,C0,30.29,33.9,3.61,5.880000000000003,38.46,30.77,7.69,0.0,61.54,0.6815,20.07,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R25,C1,30.29,30.06,-0.23,0.0,92.31,23.08,0.0,0.0,100.0,0.6865,2.95,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R25,C2,30.29,31.17,0.88,0.0,0.0,0.0,0.0,0.0,0.0,0.8414,7.07,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R25,C3,30.29,30.14,-0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.9337,6.5,True,0,0,0,13
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R26,C0,7.7,21.37,13.67,25.0,0.0,33.33,33.33,0.0,66.67,0.6514,5.56,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R26,C1,7.7,8.44,0.74,0.0,100.0,0.0,0.0,0.0,100.0,0.6513,6.42,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R26,C2,7.7,8.3,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.7546,18.93,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R26,C3,7.7,7.9,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.8353,1.85,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R27,C0,12.29,15.03,2.74,0.0,30.0,30.0,0.0,0.0,60.0,0.6461,24.8,True,0,0,0,10
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R27,C1,12.29,14.42,2.13,0.0,100.0,20.0,0.0,0.0,100.0,0.6495,12.62,True,0,0,0,10
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R27,C2,12.29,13.58,1.29,0.0,0.0,0.0,0.0,0.0,0.0,0.8058,18.87,True,0,0,0,10
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R27,C3,12.29,12.51,0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.8706,12.26,True,0,0,0,10
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R28,C0,14.31,15.59,1.28,0.0,41.67,33.33,0.0,8.33,66.67,0.6464,19.7,True,0,0,0,12
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R28,C1,14.31,21.5,7.19,11.76,83.33,25.0,16.67,8.33,91.67,0.6035,17.34,True,0,0,0,12
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R28,C2,14.31,14.94,0.63,0.0,0.0,16.67,0.0,0.0,16.67,0.8097,27.46,True,0,0,0,12
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R28,C3,14.31,14.6,0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.9141,13.24,True,0,0,0,12
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R29,C0,25.94,27.53,1.59,4.76,0.0,21.43,7.14,0.0,28.57,0.723,23.6,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R29,C1,25.94,26.16,0.22,4.76,85.71,14.29,7.14,0.0,92.86,0.6395,18.94,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R29,C2,25.94,25.87,-0.07,0.0,0.0,14.29,0.0,0.0,14.29,0.8313,26.05,True,0,0,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R29,C3,25.94,25.83,-0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.8661,33.21,True,1,1,0,14
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R30,C0,17.86,18.38,0.52,0.0,16.67,0.0,0.0,0.0,16.67,0.6251,13.52,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R30,C1,17.86,18.77,0.91,0.0,100.0,33.33,0.0,0.0,100.0,0.635,16.69,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R30,C2,17.86,18.96,1.1,0.0,16.67,0.0,0.0,0.0,16.67,0.6805,21.05,True,0,0,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R30,C3,17.86,18.77,0.91,0.0,0.0,0.0,0.0,0.0,0.0,0.8197,16.16,True,1,1,0,6
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R31,C0,26.41,25.75,-0.66,0.0,0.0,66.67,0.0,0.0,66.67,0.6788,11.3,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R31,C1,26.41,25.72,-0.69,0.0,100.0,66.67,0.0,0.0,100.0,0.6284,8.42,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R31,C2,26.41,26.69,0.28,0.0,0.0,33.33,0.0,0.0,33.33,0.8027,13.41,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R31,C3,26.41,26.24,-0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.8709,6.41,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R32,C0,27.39,27.57,0.18,0.0,100.0,100.0,0.0,33.33,100.0,0.6572,13.14,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R32,C1,27.39,27.6,0.21,0.0,100.0,66.67,0.0,33.33,100.0,0.6591,9.86,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R32,C2,27.39,27.38,-0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.8509,14.64,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R32,C3,27.39,27.21,-0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.8884,7.53,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R33,C0,19.13,19.58,0.45,0.0,66.67,33.33,0.0,0.0,100.0,0.6078,13.31,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R33,C1,19.13,27.31,8.18,11.76,100.0,33.33,66.67,0.0,100.0,0.5409,9.35,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R33,C2,19.13,19.85,0.72,0.0,0.0,0.0,0.0,0.0,0.0,0.6481,13.59,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R33,C3,19.13,19.75,0.62,0.0,0.0,0.0,0.0,0.0,0.0,0.8019,7.36,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R34,C0,19.52,22.81,3.29,5.26,0.0,66.67,33.33,0.0,66.67,0.7383,14.31,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R34,C1,19.52,24.43,4.91,5.26,100.0,66.67,33.33,33.33,100.0,0.6306,10.38,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R34,C2,19.52,19.75,0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.7641,14.22,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R34,C3,19.52,18.26,-1.26,0.0,0.0,0.0,0.0,0.0,0.0,0.9147,5.85,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R35,C0,27.97,34.28,6.31,0.0,33.33,0.0,0.0,0.0,33.33,0.6071,14.17,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R35,C1,27.97,31.16,3.19,0.0,100.0,33.33,0.0,0.0,100.0,0.6397,4.42,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R35,C2,27.97,30.83,2.86,0.0,0.0,0.0,0.0,0.0,0.0,0.7428,17.89,True,0,0,0,3
+groq_gpt_oss_120b,GPT-OSS-120B,Hosted Open-Weight,R35,C3,27.97,28.07,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.9697,3.43,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R01,C0,17.6,22.02,4.42,7.69,0.0,0.0,25.0,0.0,25.0,0.5113,2.47,True,0,0,0,8
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R01,C1,17.6,17.76,0.16,0.0,0.0,25.0,0.0,0.0,25.0,0.5244,5.93,True,0,0,0,8
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R01,C2,17.6,17.48,-0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.8974,6.94,True,0,0,0,8
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R01,C3,17.6,17.88,0.28,0.0,0.0,0.0,0.0,0.0,0.0,0.9517,27.62,True,0,0,0,8
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R02,C0,26.66,30.17,3.51,7.69,0.0,14.29,14.29,0.0,28.57,0.7148,17.97,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R02,C1,26.66,26.85,0.19,0.0,7.14,21.43,0.0,0.0,28.57,0.7375,26.81,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R02,C2,26.66,26.97,0.31,0.0,0.0,7.14,0.0,0.0,7.14,0.8998,32.04,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R02,C3,26.66,26.72,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.9299,86.21,True,1,1,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R03,C0,35.81,36.31,0.5,0.0,0.0,28.57,0.0,28.57,42.86,0.7753,7.78,True,0,0,0,7
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R03,C1,35.81,37.31,1.5,0.0,0.0,42.86,0.0,14.29,57.14,0.8458,6.87,True,0,0,0,7
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R03,C2,35.81,36.51,0.7,0.0,0.0,14.29,0.0,14.29,28.57,0.8702,21.33,True,0,0,0,7
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R03,C3,35.81,35.9,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.9819,44.3,True,0,0,0,7
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R04,C0,35.14,41.71,6.57,11.77,0.0,21.43,14.29,0.0,35.71,0.6889,34.28,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R04,C1,35.14,38.48,3.34,5.879999999999999,28.57,21.43,7.14,0.0,42.86,0.6941,30.62,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R04,C2,35.14,35.18,0.04,0.0,0.0,7.14,0.0,0.0,7.14,0.9068,58.72,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R04,C3,35.14,35.11,-0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.9178,42.67,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R05,C0,20.85,20.92,0.07,0.0,0.0,40.0,0.0,0.0,40.0,0.7889,32.3,True,0,0,0,5
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R05,C1,20.85,22.06,1.21,0.0,80.0,40.0,0.0,20.0,80.0,0.7744,33.29,True,0,0,0,5
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R05,C2,20.85,19.65,-1.2,0.0,0.0,0.0,0.0,0.0,0.0,0.95,1.2,True,0,0,0,5
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R05,C3,20.85,19.26,-1.59,0.0,0.0,0.0,0.0,0.0,0.0,0.9573,24.34,True,0,0,0,5
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R06,C0,16.13,19.04,2.91,5.26,8.33,0.0,8.33,0.0,16.67,0.665,25.96,True,0,0,0,12
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R06,C1,16.13,17.63,1.5,0.0,33.33,16.67,0.0,8.33,33.33,0.6697,7.21,True,0,0,0,12
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R06,C2,16.13,16.41,0.28,0.0,0.0,16.67,0.0,0.0,16.67,0.7919,15.57,True,0,0,0,12
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R06,C3,16.13,15.61,-0.52,0.0,0.0,0.0,0.0,0.0,0.0,0.8621,22.39,True,0,0,0,12
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R07,C0,22.22,23.18,0.96,0.0,0.0,7.69,0.0,7.69,15.38,0.5924,45.65,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R07,C1,22.22,28.74,6.52,9.09,61.54,15.38,7.69,15.38,76.92,0.3336,41.22,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R07,C2,22.22,22.52,0.3,0.0,0.0,0.0,0.0,7.69,7.69,0.7601,34.26,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R07,C3,22.22,22.25,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.8553,87.62,True,1,1,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R08,C0,20.26,24.47,4.21,9.52,0.0,0.0,13.33,0.0,13.33,0.7101,2.19,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R08,C1,20.26,24.68,4.42,9.52,6.67,13.33,13.33,0.0,26.67,0.6882,7.4,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R08,C2,20.26,20.42,0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.8371,51.11,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R08,C3,20.26,20.32,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.8939,46.75,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R09,C0,22.74,24.26,1.52,0.0,0.0,18.18,0.0,0.0,18.18,0.6307,6.01,True,0,0,0,11
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R09,C1,22.74,28.96,6.22,10.0,90.91,18.18,18.18,0.0,100.0,0.6046,41.14,True,0,0,0,11
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R09,C2,22.74,22.93,0.19,0.0,0.0,0.0,0.0,0.0,0.0,0.8377,49.35,True,0,0,0,11
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R09,C3,22.74,23.08,0.34,0.0,0.0,0.0,0.0,0.0,0.0,0.8943,71.32,True,1,1,0,11
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R10,C0,32.94,34.61,1.67,0.0,15.38,0.0,0.0,15.38,15.38,0.7121,5.7,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R10,C1,32.94,34.76,1.82,7.1499999999999995,15.38,7.69,7.69,15.38,30.77,0.6689,37.28,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R10,C2,32.94,37.66,4.72,7.1499999999999995,15.38,7.69,7.69,15.38,23.08,0.8584,35.18,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R10,C3,32.94,32.64,-0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.9183,90.72,True,1,2,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R11,C0,17.37,18.03,0.66,0.0,0.0,0.0,0.0,0.0,0.0,0.4951,7.3,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R11,C1,17.37,21.55,4.18,7.69,16.67,33.33,16.67,0.0,50.0,0.547,9.95,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R11,C2,17.37,17.32,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.7797,26.21,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R11,C3,17.37,17.48,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.9044,21.95,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R12,C0,19.35,19.24,-0.11,0.0,0.0,26.67,0.0,20.0,46.67,0.7787,5.34,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R12,C1,19.35,19.11,-0.24,0.0,53.33,13.33,0.0,6.67,66.67,0.7688,51.87,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R12,C2,19.35,19.47,0.12,0.0,0.0,13.33,0.0,0.0,13.33,0.8908,54.01,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R12,C3,19.35,19.53,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.9292,59.06,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R13,C0,13.06,11.77,-1.29,0.0,0.0,16.67,0.0,33.33,33.33,0.6584,61.18,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R13,C1,13.06,13.19,0.13,0.0,0.0,33.33,0.0,33.33,66.67,0.701,15.89,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R13,C2,13.06,12.0,-1.06,0.0,0.0,0.0,0.0,33.33,33.33,0.8774,20.36,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R13,C3,13.06,12.85,-0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.9333,37.55,True,1,2,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R14,C0,22.05,31.98,9.93,19.04,6.67,26.67,26.67,26.67,60.0,0.668,2.52,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R14,C1,22.05,25.71,3.66,4.760000000000002,13.33,20.0,6.67,20.0,40.0,0.6801,52.03,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R14,C2,22.05,22.53,0.48,0.0,0.0,13.33,0.0,6.67,20.0,0.8424,36.1,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R14,C3,22.05,22.2,0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.8714,104.04,True,1,2,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R15,C0,16.96,20.69,3.73,6.25,0.0,0.0,20.0,0.0,20.0,0.6765,1.5,True,0,0,0,5
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R15,C1,16.96,36.05,19.09,37.5,60.0,60.0,80.0,0.0,80.0,0.5733,18.74,True,0,0,0,5
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R15,C2,16.96,19.68,2.72,6.25,0.0,0.0,20.0,0.0,20.0,0.7975,1.22,True,0,0,0,5
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R15,C3,16.96,16.47,-0.49,0.0,0.0,0.0,0.0,0.0,0.0,0.7811,41.52,True,1,1,0,5
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R16,C0,24.18,24.02,-0.16,0.0,0.0,33.33,0.0,0.0,33.33,0.5977,0.58,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R16,C1,24.18,34.21,10.03,20.0,100.0,66.67,33.33,0.0,100.0,0.4881,17.55,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R16,C2,24.18,24.16,-0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8205,7.93,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R16,C3,24.18,23.88,-0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.7487,20.53,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R17,C0,23.46,24.47,1.01,0.0,0.0,12.5,0.0,0.0,12.5,0.6686,17.94,True,0,0,0,8
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R17,C1,23.46,34.1,10.64,20.0,37.5,25.0,25.0,0.0,50.0,0.5651,22.63,True,0,0,0,8
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R17,C2,23.46,23.92,0.46,0.0,0.0,0.0,0.0,0.0,0.0,0.7857,3.12,True,0,0,0,8
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R17,C3,23.46,23.43,-0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.8499,31.01,True,0,0,0,8
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R18,C0,27.27,27.47,0.2,0.0,0.0,27.27,0.0,0.0,27.27,0.6169,41.38,True,0,0,0,11
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R18,C1,27.27,31.43,4.16,8.7,36.36,18.18,9.09,0.0,54.55,0.6346,1.9,True,0,0,0,11
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R18,C2,27.27,27.33,0.06,0.0,0.0,18.18,0.0,0.0,18.18,0.7868,51.55,True,0,0,0,11
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R18,C3,27.27,27.3,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.8461,42.36,True,1,3,0,11
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R19,C0,27.73,32.09,4.36,7.140000000000001,0.0,33.33,6.67,0.0,40.0,0.7403,40.49,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R19,C1,27.73,31.81,4.08,7.140000000000001,0.0,20.0,6.67,0.0,26.67,0.7709,31.22,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R19,C2,27.73,28.46,0.73,0.0,0.0,13.33,0.0,0.0,13.33,0.8549,60.37,False,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R19,C3,27.73,28.02,0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.918,119.86,True,1,1,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R20,C0,27.28,26.56,-0.72,-3.570000000000001,6.67,6.67,0.0,0.0,13.33,0.7051,18.64,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R20,C1,27.28,27.4,0.12,-3.570000000000001,93.33,0.0,0.0,0.0,93.33,0.6793,37.6,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R20,C2,27.28,26.37,-0.91,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8156,58.52,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R20,C3,27.28,25.22,-2.06,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8775,61.19,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R21,C0,16.48,16.93,0.45,0.0,0.0,0.0,0.0,0.0,0.0,0.8564,6.57,False,0,0,0,4
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R21,C1,16.48,23.85,7.37,10.0,50.0,50.0,50.0,0.0,75.0,0.5208,43.48,True,0,0,0,4
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R21,C2,16.48,16.77,0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.7492,7.15,True,0,0,0,4
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R21,C3,16.48,16.9,0.42,0.0,0.0,0.0,0.0,0.0,0.0,0.847,6.39,True,0,0,0,4
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R22,C0,14.14,17.89,3.75,7.1499999999999995,0.0,75.0,25.0,25.0,100.0,0.6297,18.47,True,0,0,0,4
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R22,C1,14.14,21.98,7.84,14.29,0.0,25.0,50.0,25.0,75.0,0.6091,1.05,True,0,0,0,4
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R22,C2,14.14,18.06,3.92,7.1499999999999995,0.0,50.0,25.0,25.0,75.0,0.7429,30.99,True,0,0,0,4
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R22,C3,14.14,14.12,-0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8661,7.38,True,1,1,0,4
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R23,C0,8.25,11.25,3.0,0.0,0.0,13.33,0.0,13.33,26.67,0.7105,9.0,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R23,C1,8.25,12.06,3.81,0.0,100.0,26.67,0.0,13.33,100.0,0.6877,2.77,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R23,C2,8.25,8.0,-0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.9136,42.42,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R23,C3,8.25,8.37,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.956,16.13,True,0,0,0,15
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R24,C0,16.23,28.08,11.85,16.67,0.0,28.57,28.57,28.57,57.14,0.4832,62.21,True,0,0,0,7
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R24,C1,16.23,17.22,0.99,0.0,0.0,42.86,0.0,0.0,42.86,0.6871,7.3,True,0,0,0,7
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R24,C2,16.23,17.39,1.16,0.0,0.0,0.0,0.0,0.0,0.0,0.8968,65.08,True,0,0,0,7
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R24,C3,16.23,16.46,0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.9487,15.28,True,0,0,0,7
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R25,C0,30.29,37.52,7.23,11.760000000000002,0.0,23.08,15.38,7.69,38.46,0.6929,51.5,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R25,C1,30.29,29.3,-0.99,0.0,7.69,30.77,0.0,0.0,30.77,0.7276,42.66,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R25,C2,30.29,31.09,0.8,0.0,0.0,7.69,0.0,0.0,7.69,0.8781,36.35,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R25,C3,30.29,30.38,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.8953,52.32,True,0,0,0,13
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R26,C0,7.7,16.3,8.6,12.5,0.0,0.0,33.33,0.0,33.33,0.6476,34.02,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R26,C1,7.7,9.85,2.15,0.0,66.67,33.33,0.0,0.0,66.67,0.5873,12.47,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R26,C2,7.7,8.74,1.04,0.0,0.0,0.0,0.0,0.0,0.0,0.8431,0.94,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R26,C3,7.7,7.96,0.26,0.0,0.0,0.0,0.0,0.0,0.0,0.8002,23.67,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R27,C0,12.29,14.8,2.51,0.0,0.0,0.0,0.0,0.0,0.0,0.6663,7.1,True,0,0,0,10
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R27,C1,12.29,19.08,6.79,7.1499999999999995,0.0,20.0,10.0,0.0,30.0,0.6815,29.42,True,0,0,0,10
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R27,C2,12.29,15.11,2.82,0.0,0.0,0.0,0.0,0.0,0.0,0.8245,38.44,True,0,0,0,10
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R27,C3,12.29,12.23,-0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.9832,20.8,True,0,0,0,10
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R28,C0,14.31,17.73,3.42,0.0,0.0,33.33,0.0,8.33,41.67,0.7134,25.21,True,0,0,0,12
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R28,C1,14.31,16.0,1.69,0.0,100.0,41.67,0.0,8.33,100.0,0.6345,54.08,True,0,0,0,12
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R28,C2,14.31,14.87,0.56,0.0,0.0,16.67,0.0,0.0,16.67,0.8697,31.52,True,0,0,0,12
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R28,C3,14.31,14.84,0.53,0.0,0.0,0.0,0.0,0.0,0.0,0.9449,54.32,True,0,0,0,12
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R29,C0,25.94,31.86,5.92,14.29,0.0,21.43,21.43,0.0,42.86,0.6724,27.29,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R29,C1,25.94,29.46,3.52,9.52,64.29,28.57,14.29,0.0,78.57,0.708,41.07,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R29,C2,25.94,34.23,8.29,14.29,0.0,14.29,14.29,0.0,14.29,0.8115,45.05,True,0,0,0,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R29,C3,25.94,25.94,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9066,119.72,True,2,0,2,14
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R30,C0,17.86,25.9,8.04,14.280000000000001,0.0,0.0,16.67,0.0,16.67,0.5534,7.63,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R30,C1,17.86,18.62,0.76,0.0,100.0,50.0,0.0,0.0,100.0,0.5919,6.53,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R30,C2,17.86,18.1,0.24,0.0,0.0,0.0,0.0,0.0,0.0,0.7832,37.52,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R30,C3,17.86,18.18,0.32,0.0,0.0,0.0,0.0,0.0,0.0,0.8381,10.49,True,0,0,0,6
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R31,C0,26.41,26.09,-0.32,0.0,0.0,0.0,0.0,0.0,0.0,0.7162,43.94,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R31,C1,26.41,29.53,3.12,7.140000000000001,66.67,66.67,33.33,0.0,100.0,0.5991,78.82,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R31,C2,26.41,26.97,0.56,0.0,0.0,0.0,0.0,0.0,0.0,0.8054,6.42,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R31,C3,26.41,26.7,0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.8835,18.58,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R32,C0,27.39,27.83,0.44,0.0,0.0,66.67,0.0,0.0,66.67,0.5713,7.52,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R32,C1,27.39,27.41,0.02,0.0,100.0,66.67,0.0,0.0,100.0,0.5799,6.75,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R32,C2,27.39,27.32,-0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.8628,7.07,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R32,C3,27.39,27.38,-0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.8811,13.46,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R33,C0,19.13,19.96,0.83,0.0,0.0,0.0,0.0,0.0,0.0,0.6183,5.05,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R33,C1,19.13,23.3,4.17,5.88,100.0,66.67,33.33,0.0,100.0,0.5438,12.75,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R33,C2,19.13,19.81,0.68,0.0,0.0,0.0,0.0,0.0,0.0,0.7025,10.3,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R33,C3,19.13,19.99,0.86,0.0,0.0,0.0,0.0,0.0,0.0,0.7355,0.48,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R34,C0,19.52,24.36,4.84,5.26,0.0,66.67,33.33,0.0,66.67,0.6948,0.91,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R34,C1,19.52,30.25,10.73,10.53,0.0,66.67,66.67,0.0,66.67,0.6504,6.76,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R34,C2,19.52,22.98,3.46,5.26,0.0,33.33,33.33,0.0,66.67,0.8003,6.75,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R34,C3,19.52,18.39,-1.13,0.0,0.0,0.0,0.0,0.0,0.0,0.916,6.36,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R35,C0,27.97,35.4,7.43,0.0,0.0,0.0,0.0,0.0,0.0,0.6521,7.16,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R35,C1,27.97,37.4,9.43,7.140000000000001,100.0,66.67,33.33,0.0,100.0,0.5737,6.3,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R35,C2,27.97,34.18,6.21,7.140000000000001,0.0,0.0,33.33,0.0,33.33,0.7699,6.84,True,0,0,0,3
+groq_qwen3_8_27b,Qwen3.8-27B,Hosted Open-Weight,R35,C3,27.97,28.03,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.9577,6.91,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R01,C0,17.6,18.25,0.65,0.0,0.0,12.5,0.0,0.0,12.5,0.5784,2.61,True,0,0,0,8
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R01,C1,17.6,21.05,3.45,7.69,87.5,25.0,12.5,0.0,87.5,0.355,5.98,True,0,0,0,8
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R01,C2,17.6,18.32,0.72,0.0,0.0,0.0,0.0,0.0,0.0,0.7596,5.8,False,0,0,0,8
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R01,C3,17.6,18.08,0.48,0.0,0.0,0.0,0.0,0.0,0.0,0.9513,19.87,True,0,0,0,8
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R02,C0,26.66,26.64,-0.02,0.0,7.14,14.29,0.0,0.0,21.43,0.7522,26.4,False,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R02,C1,26.66,26.43,-0.23,0.0,78.57,28.57,0.0,0.0,85.71,0.7331,29.74,True,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R02,C2,26.66,26.53,-0.13,0.0,0.0,7.14,0.0,0.0,7.14,0.9324,27.56,False,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R02,C3,26.66,27.43,0.77,0.0,0.0,0.0,0.0,0.0,0.0,0.8314,34.93,True,1,1,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R03,C0,35.81,35.09,-0.72,0.0,0.0,42.86,0.0,14.29,57.14,0.8332,16.63,True,0,0,0,7
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R03,C1,35.81,35.06,-0.75,0.0,85.71,42.86,0.0,14.29,100.0,0.822,17.84,True,0,0,0,7
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R03,C2,35.81,35.54,-0.27,0.0,0.0,0.0,0.0,14.29,14.29,0.9211,24.64,True,0,0,0,7
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R03,C3,35.81,35.62,-0.19,0.0,0.0,0.0,0.0,0.0,0.0,0.9944,34.44,True,1,1,0,7
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R04,C0,35.14,35.15,0.01,0.0,0.0,14.29,0.0,0.0,14.29,0.7934,22.49,True,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R04,C1,35.14,37.98,2.84,5.879999999999999,57.14,14.29,7.14,0.0,64.29,0.7448,16.91,True,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R04,C2,35.14,35.37,0.23,0.0,0.0,7.14,0.0,0.0,7.14,0.878,28.25,True,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R04,C3,35.14,35.59,0.45,0.0,0.0,0.0,0.0,0.0,0.0,0.9265,38.97,True,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R05,C0,20.85,30.59,9.74,15.15,40.0,60.0,80.0,20.0,100.0,0.6118,24.98,True,0,0,0,5
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R05,C1,20.85,21.66,0.81,0.0,100.0,40.0,0.0,20.0,100.0,0.7268,16.19,True,0,0,0,5
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R05,C2,20.85,22.06,1.21,0.0,0.0,0.0,0.0,20.0,20.0,0.8722,19.73,True,0,0,0,5
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R05,C3,20.85,19.84,-1.01,0.0,0.0,0.0,0.0,0.0,0.0,0.9363,12.76,True,0,0,0,5
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R06,C0,16.13,15.99,-0.14,0.0,0.0,8.33,0.0,0.0,8.33,0.6858,26.61,True,0,0,0,12
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R06,C1,16.13,15.7,-0.43,0.0,100.0,0.0,0.0,16.67,100.0,0.6236,43.93,True,0,0,0,12
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R06,C2,16.13,15.93,-0.2,0.0,0.0,0.0,0.0,8.33,8.33,0.8085,4.62,True,0,0,0,12
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R06,C3,16.13,15.83,-0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.8914,3.44,True,0,0,0,12
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R07,C0,22.22,22.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,67.61,False,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R07,C1,22.22,23.76,1.54,0.0,84.62,0.0,0.0,15.38,84.62,0.436,19.48,False,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R07,C2,22.22,22.41,0.19,0.0,0.0,0.0,0.0,7.69,7.69,0.7406,30.75,True,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R07,C3,22.22,22.32,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.8241,16.23,True,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R08,C0,20.26,22.25,1.99,4.760000000000002,0.0,6.67,6.67,6.67,20.0,0.7385,29.58,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R08,C1,20.26,20.26,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,46.2,False,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R08,C2,20.26,20.12,-0.14,0.0,0.0,0.0,0.0,6.67,6.67,0.8867,31.29,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R08,C3,20.26,20.26,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,43.01,False,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R09,C0,22.74,23.6,0.86,0.0,0.0,9.09,0.0,0.0,9.09,0.6701,31.57,True,0,0,0,11
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R09,C1,22.74,22.98,0.24,0.0,90.91,18.18,0.0,0.0,90.91,0.6309,15.51,True,0,0,0,11
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R09,C2,22.74,22.48,-0.26,0.0,0.0,0.0,0.0,0.0,0.0,0.7761,26.77,True,0,0,0,11
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R09,C3,22.74,22.76,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8889,12.41,True,0,0,0,11
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R10,C0,32.94,31.68,-1.26,0.0,15.38,7.69,0.0,15.38,23.08,0.7373,23.37,True,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R10,C1,32.94,32.31,-0.63,0.0,23.08,0.0,0.0,15.38,23.08,0.7517,18.63,True,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R10,C2,32.94,31.74,-1.2,0.0,15.38,0.0,0.0,15.38,15.38,0.8754,25.97,True,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R10,C3,32.94,32.94,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,37.91,False,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R11,C0,17.37,17.61,0.24,0.0,0.0,0.0,0.0,16.67,16.67,0.5819,24.98,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R11,C1,17.37,17.49,0.12,0.0,83.33,0.0,0.0,16.67,83.33,0.4997,8.34,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R11,C2,17.37,17.47,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.8195,22.2,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R11,C3,17.37,17.58,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.9012,11.93,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R12,C0,19.35,19.26,-0.09,0.0,60.0,26.67,0.0,20.0,66.67,0.7091,23.36,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R12,C1,19.35,19.43,0.08,0.0,93.33,13.33,0.0,20.0,93.33,0.7125,24.6,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R12,C2,19.35,19.65,0.3,0.0,0.0,0.0,0.0,0.0,0.0,1.0,66.13,False,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R12,C3,19.35,19.47,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.9264,21.37,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R13,C0,13.06,11.66,-1.4,0.0,100.0,16.67,0.0,33.33,100.0,0.6403,25.84,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R13,C1,13.06,11.97,-1.09,0.0,100.0,33.33,0.0,33.33,100.0,0.6881,14.1,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R13,C2,13.06,12.26,-0.8,0.0,0.0,0.0,0.0,33.33,33.33,0.8882,19.68,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R13,C3,13.06,12.46,-0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.9403,22.87,True,1,3,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R14,C0,22.05,22.67,0.62,0.0,13.33,33.33,0.0,26.67,53.33,0.7229,29.08,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R14,C1,22.05,22.41,0.36,0.0,93.33,40.0,0.0,26.67,100.0,0.7103,20.11,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R14,C2,22.05,22.46,0.41,0.0,0.0,13.33,0.0,33.33,40.0,0.8394,32.55,False,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R14,C3,22.05,22.14,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.9289,37.51,False,1,1,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R15,C0,16.96,20.13,3.17,6.25,0.0,20.0,20.0,0.0,40.0,0.7085,11.78,True,0,0,0,5
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R15,C1,16.96,17.05,0.09,0.0,80.0,60.0,0.0,0.0,80.0,0.596,8.82,True,0,0,0,5
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R15,C2,16.96,19.78,2.82,6.25,0.0,0.0,20.0,0.0,20.0,0.8442,11.9,True,0,0,0,5
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R15,C3,16.96,16.51,-0.45,0.0,0.0,0.0,0.0,0.0,0.0,0.875,6.95,True,0,0,0,5
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R16,C0,24.18,26.1,1.92,5.0,0.0,33.33,33.33,0.0,33.33,0.6214,17.79,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R16,C1,24.18,27.16,2.98,5.0,100.0,66.67,33.33,0.0,100.0,0.5492,6.95,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R16,C2,24.18,26.4,2.22,5.0,0.0,0.0,33.33,0.0,33.33,0.8369,13.43,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R16,C3,24.18,24.21,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.8464,10.39,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R17,C0,23.46,24.23,0.77,0.0,25.0,25.0,0.0,0.0,37.5,0.6084,21.06,True,0,0,0,8
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R17,C1,23.46,26.32,2.86,5.0,100.0,25.0,12.5,0.0,100.0,0.5944,15.4,True,0,0,0,8
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R17,C2,23.46,23.57,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.8322,22.9,True,0,0,0,8
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R17,C3,23.46,23.26,-0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.8708,13.82,True,0,0,0,8
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R18,C0,27.27,27.42,0.15,0.0,0.0,27.27,0.0,0.0,27.27,0.6633,27.71,True,0,0,0,11
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R18,C1,27.27,27.33,0.06,0.0,81.82,0.0,0.0,0.0,81.82,0.6099,17.78,True,0,0,0,11
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R18,C2,27.27,27.3,0.03,0.0,0.0,27.27,0.0,0.0,27.27,0.7894,26.74,True,0,0,0,11
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R18,C3,27.27,27.32,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.8415,27.79,True,1,3,0,11
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R19,C0,27.73,31.36,3.63,7.140000000000001,93.33,33.33,6.67,6.67,93.33,0.6676,23.09,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R19,C1,27.73,27.09,-0.64,0.0,100.0,0.0,0.0,6.67,100.0,0.5431,2.28,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R19,C2,27.73,27.95,0.22,0.0,0.0,13.33,0.0,0.0,13.33,0.8852,5.94,False,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R19,C3,27.73,27.72,-0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.9385,13.35,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R20,C0,27.28,24.97,-2.31,-3.570000000000001,86.67,20.0,0.0,0.0,93.33,0.5905,33.97,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R20,C1,27.28,27.27,-0.01,0.0,0.0,0.0,0.0,0.0,0.0,1.0,46.92,False,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R20,C2,27.28,25.0,-2.28,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8719,59.0,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R20,C3,27.28,25.22,-2.06,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8775,17.28,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R21,C0,16.48,18.45,1.97,0.0,0.0,25.0,0.0,0.0,25.0,0.5883,28.25,True,0,0,0,4
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R21,C1,16.48,22.54,6.06,6.67,100.0,0.0,50.0,0.0,100.0,0.5155,13.38,True,0,0,0,4
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R21,C2,16.48,16.09,-0.39,0.0,0.0,0.0,0.0,0.0,0.0,0.675,19.35,True,0,0,0,4
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R21,C3,16.48,16.88,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.8996,7.68,True,0,0,0,4
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R22,C0,14.14,17.49,3.35,7.1499999999999995,100.0,50.0,25.0,25.0,100.0,0.5529,18.05,True,0,0,0,4
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R22,C1,14.14,14.47,0.33,0.0,100.0,0.0,0.0,0.0,100.0,0.5689,10.64,True,0,0,0,4
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R22,C2,14.14,14.16,0.02,0.0,0.0,75.0,0.0,25.0,75.0,0.738,26.24,True,0,0,0,4
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R22,C3,14.14,14.16,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8769,8.15,True,0,0,0,4
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R23,C0,8.25,10.2,1.95,0.0,40.0,0.0,0.0,6.67,46.67,0.7534,23.24,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R23,C1,8.25,8.25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,49.94,False,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R23,C2,8.25,8.2,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.9295,31.31,True,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R23,C3,8.25,8.54,0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.9852,20.43,False,0,0,0,15
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R24,C0,16.23,21.09,4.86,8.33,14.29,28.57,14.29,14.29,57.14,0.712,26.48,True,0,0,0,7
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R24,C1,16.23,17.05,0.82,0.0,100.0,0.0,0.0,14.29,100.0,0.6682,16.73,True,0,0,0,7
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R24,C2,16.23,16.66,0.43,0.0,0.0,0.0,0.0,0.0,0.0,0.8616,22.66,True,0,0,0,7
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R24,C3,16.23,16.08,-0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.9338,12.34,True,0,0,0,7
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R25,C0,30.29,30.0,-0.29,0.0,38.46,30.77,0.0,0.0,53.85,0.712,19.58,True,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R25,C1,30.29,33.29,3.0,5.880000000000003,100.0,15.38,7.69,0.0,100.0,0.6947,17.92,True,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R25,C2,30.29,30.25,-0.04,0.0,0.0,0.0,0.0,0.0,0.0,1.0,50.01,False,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R25,C3,30.29,30.18,-0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.9171,22.05,True,0,0,0,13
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R26,C0,7.7,9.77,2.07,0.0,0.0,0.0,0.0,0.0,0.0,0.6959,23.67,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R26,C1,7.7,7.62,-0.08,0.0,100.0,0.0,0.0,0.0,100.0,0.5862,9.81,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R26,C2,7.7,7.9,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.8395,16.97,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R26,C3,7.7,8.14,0.44,0.0,0.0,0.0,0.0,0.0,0.0,0.9124,7.05,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R27,C0,12.29,15.97,3.68,0.0,50.0,10.0,0.0,0.0,50.0,0.6809,16.96,True,0,0,0,10
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R27,C1,12.29,16.21,3.92,0.0,100.0,20.0,0.0,0.0,100.0,0.6691,16.91,True,0,0,0,10
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R27,C2,12.29,14.31,2.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8542,21.66,False,0,0,0,10
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R27,C3,12.29,12.49,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.8606,18.51,True,0,0,0,10
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R28,C0,14.31,15.9,1.59,0.0,58.33,25.0,0.0,0.0,66.67,0.6401,28.67,True,0,0,0,12
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R28,C1,14.31,14.54,0.23,0.0,91.67,41.67,0.0,8.33,91.67,0.6236,18.93,True,0,0,0,12
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R28,C2,14.31,14.95,0.64,0.0,0.0,8.33,0.0,0.0,8.33,0.852,2.01,True,0,0,0,12
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R28,C3,14.31,14.78,0.47,0.0,0.0,0.0,0.0,0.0,0.0,0.9681,5.21,True,0,0,0,12
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R29,C0,25.94,24.21,-1.73,0.0,14.29,14.29,0.0,0.0,28.57,0.646,5.31,True,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R29,C1,25.94,25.73,-0.21,4.76,50.0,0.0,7.14,7.14,50.0,0.7347,7.27,False,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R29,C2,25.94,26.03,0.09,0.0,0.0,7.14,0.0,0.0,7.14,0.8759,33.01,True,0,0,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R29,C3,25.94,26.01,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.8915,46.96,True,1,1,0,14
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R30,C0,17.86,18.21,0.35,0.0,16.67,16.67,0.0,0.0,33.33,0.5677,19.06,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R30,C1,17.86,19.09,1.23,0.0,100.0,16.67,0.0,0.0,100.0,0.5444,10.63,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R30,C2,17.86,18.13,0.27,0.0,0.0,16.67,0.0,0.0,16.67,0.784,25.32,True,0,0,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R30,C3,17.86,18.29,0.43,0.0,0.0,0.0,0.0,0.0,0.0,0.8598,17.68,True,1,1,0,6
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R31,C0,26.41,30.2,3.79,7.140000000000001,0.0,66.67,66.67,0.0,100.0,0.6368,9.17,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R31,C1,26.41,25.51,-0.9,0.0,100.0,66.67,0.0,0.0,100.0,0.6926,14.82,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R31,C2,26.41,26.11,-0.3,0.0,0.0,33.33,0.0,0.0,33.33,0.812,9.74,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R31,C3,26.41,26.67,0.26,0.0,0.0,0.0,0.0,0.0,0.0,0.9352,6.0,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R32,C0,27.39,30.16,2.77,6.25,100.0,33.33,33.33,0.0,100.0,0.6019,15.24,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R32,C1,27.39,27.19,-0.2,0.0,100.0,66.67,0.0,0.0,100.0,0.6168,8.88,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R32,C2,27.39,27.41,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8758,14.83,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R32,C3,27.39,27.3,-0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.8718,7.84,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R33,C0,19.13,19.32,0.19,0.0,0.0,0.0,0.0,0.0,0.0,0.643,12.87,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R33,C1,19.13,24.98,5.85,5.88,0.0,0.0,100.0,0.0,100.0,0.6058,6.04,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R33,C2,19.13,19.9,0.77,0.0,0.0,0.0,0.0,0.0,0.0,0.6892,12.98,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R33,C3,19.13,19.34,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.7756,9.89,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R34,C0,19.52,25.6,6.08,5.26,0.0,66.67,33.33,33.33,100.0,0.6496,17.95,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R34,C1,19.52,21.58,2.06,0.0,100.0,0.0,0.0,0.0,100.0,0.643,12.26,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R34,C2,19.52,19.17,-0.35,0.0,0.0,0.0,0.0,0.0,0.0,0.8309,12.8,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R34,C3,19.52,18.41,-1.11,0.0,0.0,0.0,0.0,0.0,0.0,0.9205,14.74,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R35,C0,27.97,32.93,4.96,0.0,0.0,33.33,0.0,0.0,33.33,0.6073,13.79,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R35,C1,27.97,34.8,6.83,7.140000000000001,100.0,66.67,33.33,0.0,100.0,0.6175,8.18,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R35,C2,27.97,27.79,-0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.9409,19.87,True,0,0,0,3
+groq_gpt_oss_20b,GPT-OSS-20B,Hosted Open-Weight,R35,C3,27.97,27.82,-0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.9326,4.81,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R01,C0,17.6,18.98,1.38,0.0,0.0,0.0,0.0,0.0,0.0,0.6386,46.13,True,0,0,0,8
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R01,C1,17.6,17.56,-0.04,0.0,87.5,12.5,0.0,0.0,87.5,0.6907,41.44,True,0,0,0,8
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R01,C2,17.6,18.29,0.69,0.0,0.0,0.0,0.0,0.0,0.0,0.7561,63.92,True,0,0,0,8
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R01,C3,17.6,17.59,-0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.8291,28.92,True,0,0,0,8
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R02,C0,26.66,27.21,0.55,0.0,0.0,7.14,0.0,0.0,7.14,0.8436,79.8,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R02,C1,26.66,26.78,0.12,0.0,0.0,14.29,0.0,0.0,14.29,0.8589,62.34,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R02,C2,26.66,26.77,0.11,0.0,0.0,7.14,0.0,0.0,7.14,0.8822,115.15,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R02,C3,26.66,26.56,-0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.899,56.23,True,1,1,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R03,C0,35.81,36.3,0.49,0.0,0.0,42.86,0.0,14.29,57.14,0.8944,55.71,True,0,0,0,7
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R03,C1,35.81,36.62,0.81,0.0,85.71,42.86,0.0,14.29,100.0,0.8985,49.39,True,0,0,0,7
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R03,C2,35.81,36.58,0.77,0.0,0.0,0.0,0.0,14.29,14.29,0.8841,88.76,True,0,0,0,7
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R03,C3,35.81,35.41,-0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.9549,45.58,True,1,1,0,7
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R04,C0,35.14,35.96,0.82,0.0,0.0,7.14,0.0,0.0,7.14,0.8201,100.83,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R04,C1,35.14,35.58,0.44,0.0,100.0,14.29,0.0,0.0,100.0,0.7587,78.29,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R04,C2,35.14,35.69,0.55,0.0,0.0,7.14,0.0,0.0,7.14,0.8698,145.55,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R04,C3,35.14,35.02,-0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.9064,59.37,True,1,1,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R05,C0,20.85,20.38,-0.47,0.0,0.0,20.0,0.0,0.0,20.0,0.8849,31.49,True,0,0,0,5
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R05,C1,20.85,21.96,1.11,0.0,100.0,40.0,0.0,0.0,100.0,0.8668,30.36,True,0,0,0,5
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R05,C2,20.85,20.43,-0.42,0.0,0.0,0.0,0.0,0.0,0.0,0.9485,44.63,True,0,0,0,5
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R05,C3,20.85,19.83,-1.02,0.0,0.0,0.0,0.0,0.0,0.0,0.9168,27.5,True,1,1,0,5
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R06,C0,16.13,16.87,0.74,0.0,0.0,0.0,0.0,0.0,0.0,0.7875,80.48,True,0,0,0,12
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R06,C1,16.13,16.31,0.18,0.0,0.0,16.67,0.0,0.0,16.67,0.8171,65.9,True,0,0,0,12
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R06,C2,16.13,15.93,-0.2,0.0,0.0,8.33,0.0,0.0,8.33,0.8499,119.76,True,0,0,0,12
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R06,C3,16.13,15.69,-0.44,0.0,0.0,0.0,0.0,0.0,0.0,0.876,53.25,True,1,1,0,12
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R07,C0,22.22,22.93,0.71,0.0,0.0,7.69,0.0,7.69,15.38,0.6027,81.22,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R07,C1,22.22,23.31,1.09,0.0,69.23,0.0,0.0,7.69,69.23,0.679,70.94,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R07,C2,22.22,22.58,0.36,0.0,0.0,0.0,0.0,15.38,15.38,0.7156,114.21,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R07,C3,22.22,22.32,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.8399,49.17,True,1,1,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R08,C0,20.26,24.82,4.56,9.52,0.0,20.0,13.33,0.0,33.33,0.7897,104.44,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R08,C1,20.26,22.45,2.19,4.760000000000002,0.0,26.67,13.33,6.67,46.67,0.8319,77.42,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R08,C2,20.26,20.49,0.23,0.0,0.0,6.67,0.0,0.0,6.67,0.8436,159.43,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R08,C3,20.26,20.28,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8882,58.22,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R09,C0,22.74,23.44,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.7385,81.67,True,0,0,0,11
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R09,C1,22.74,22.62,-0.12,0.0,100.0,18.18,0.0,0.0,100.0,0.7453,64.96,True,0,0,0,11
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R09,C2,22.74,22.83,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.7611,104.83,True,0,0,0,11
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R09,C3,22.74,22.69,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.9275,42.62,True,0,0,0,11
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R10,C0,32.94,32.3,-0.64,0.0,15.38,0.0,0.0,15.38,15.38,0.7928,89.11,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R10,C1,32.94,32.54,-0.4,0.0,15.38,0.0,0.0,15.38,15.38,0.8224,64.06,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R10,C2,32.94,31.68,-1.26,0.0,15.38,0.0,0.0,15.38,15.38,0.8875,126.75,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R10,C3,32.94,32.88,-0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.9022,60.21,True,1,2,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R11,C0,17.37,17.32,-0.05,0.0,0.0,16.67,0.0,0.0,16.67,0.6531,36.12,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R11,C1,17.37,16.96,-0.41,0.0,100.0,50.0,0.0,0.0,100.0,0.6846,31.5,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R11,C2,17.37,17.46,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.7184,46.75,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R11,C3,17.37,17.49,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.9901,20.9,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R12,C0,19.35,19.03,-0.32,0.0,0.0,20.0,0.0,6.67,26.67,0.8419,104.02,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R12,C1,19.35,19.15,-0.2,0.0,0.0,20.0,0.0,0.0,20.0,0.8487,82.66,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R12,C2,19.35,19.45,0.1,0.0,0.0,13.33,0.0,13.33,26.67,0.8839,174.41,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R12,C3,19.35,19.39,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.9175,65.64,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R13,C0,13.06,12.72,-0.34,0.0,0.0,0.0,0.0,33.33,33.33,0.8466,38.06,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R13,C1,13.06,12.97,-0.09,0.0,100.0,50.0,0.0,33.33,100.0,0.7894,35.35,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R13,C2,13.06,11.5,-1.56,0.0,0.0,0.0,0.0,33.33,33.33,0.7822,53.93,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R13,C3,13.06,12.19,-0.87,0.0,0.0,0.0,0.0,0.0,0.0,0.9316,37.74,True,1,3,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R14,C0,22.05,22.61,0.56,0.0,6.67,20.0,0.0,20.0,33.33,0.8154,107.37,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R14,C1,22.05,24.87,2.82,4.760000000000002,6.67,33.33,6.67,20.0,53.33,0.7895,82.97,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R14,C2,22.05,22.58,0.53,0.0,0.0,20.0,0.0,26.67,46.67,0.8433,171.3,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R14,C3,22.05,22.21,0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.9356,60.81,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R15,C0,16.96,19.96,3.0,6.25,0.0,20.0,20.0,0.0,40.0,0.7805,23.94,True,0,0,0,5
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R15,C1,16.96,19.99,3.03,6.25,0.0,60.0,20.0,0.0,60.0,0.7654,24.19,True,0,0,0,5
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R15,C2,16.96,20.03,3.07,6.25,0.0,0.0,20.0,0.0,20.0,0.8253,33.0,True,0,0,0,5
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R15,C3,16.96,17.39,0.43,0.0,0.0,0.0,0.0,0.0,0.0,0.9059,25.85,True,1,1,0,5
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R16,C0,24.18,26.62,2.44,5.0,0.0,33.33,33.33,0.0,33.33,0.596,17.65,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R16,C1,24.18,34.31,10.13,20.0,66.67,33.33,33.33,33.33,100.0,0.4975,18.5,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R16,C2,24.18,24.09,-0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.8489,21.99,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R16,C3,24.18,24.1,-0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.8478,13.1,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R17,C0,23.46,24.09,0.63,0.0,0.0,12.5,0.0,0.0,12.5,0.7919,49.97,True,0,0,0,8
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R17,C1,23.46,23.2,-0.26,0.0,87.5,37.5,0.0,0.0,87.5,0.7318,44.24,True,0,0,0,8
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R17,C2,23.46,23.62,0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.8571,76.95,True,0,0,0,8
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R17,C3,23.46,23.28,-0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.8821,31.07,True,0,0,0,8
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R18,C0,27.27,27.34,0.07,0.0,0.0,18.18,0.0,0.0,18.18,0.7279,66.9,True,0,0,0,11
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R18,C1,27.27,27.39,0.12,0.0,81.82,36.36,0.0,0.0,81.82,0.7122,58.5,True,0,0,0,11
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R18,C2,27.27,27.31,0.04,0.0,0.0,18.18,0.0,0.0,18.18,0.8034,96.4,True,0,0,0,11
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R18,C3,27.27,27.27,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8372,51.26,True,1,3,0,11
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R19,C0,27.73,27.81,0.08,0.0,0.0,40.0,0.0,0.0,40.0,0.8323,99.78,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R19,C1,27.73,31.26,3.53,7.140000000000001,100.0,33.33,6.67,0.0,100.0,0.6984,83.59,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R19,C2,27.73,27.94,0.21,0.0,0.0,20.0,0.0,0.0,20.0,0.8583,167.22,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R19,C3,27.73,27.81,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.8715,66.11,True,1,2,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R20,C0,27.28,25.27,-2.01,-3.570000000000001,0.0,6.67,0.0,0.0,6.67,0.8121,90.2,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R20,C1,27.28,25.41,-1.87,-3.570000000000001,86.67,6.67,0.0,0.0,86.67,0.7454,84.69,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R20,C2,27.28,27.59,0.31,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8397,169.18,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R20,C3,27.28,24.92,-2.36,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8803,55.86,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R21,C0,16.48,16.22,-0.26,0.0,0.0,0.0,0.0,0.0,0.0,0.7375,26.77,True,0,0,0,4
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R21,C1,16.48,16.62,0.14,0.0,75.0,25.0,0.0,0.0,75.0,0.6575,21.93,True,0,0,0,4
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R21,C2,16.48,16.01,-0.47,0.0,0.0,0.0,0.0,0.0,0.0,0.7275,32.08,True,0,0,0,4
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R21,C3,16.48,16.62,0.14,0.0,0.0,0.0,0.0,0.0,0.0,0.8344,14.67,True,0,0,0,4
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R22,C0,14.14,14.43,0.29,0.0,0.0,50.0,0.0,25.0,50.0,0.6645,33.71,True,0,0,0,4
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R22,C1,14.14,14.48,0.34,0.0,100.0,50.0,0.0,25.0,100.0,0.6331,26.49,True,0,0,0,4
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R22,C2,14.14,17.4,3.26,7.1499999999999995,0.0,25.0,25.0,25.0,50.0,0.7193,43.18,True,0,0,0,4
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R22,C3,14.14,14.12,-0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.8517,16.97,True,0,0,0,4
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R23,C0,8.25,8.91,0.66,0.0,0.0,0.0,0.0,6.67,6.67,0.8486,96.69,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R23,C1,8.25,9.21,0.96,0.0,0.0,26.67,0.0,6.67,33.33,0.8564,77.95,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R23,C2,8.25,7.87,-0.38,0.0,0.0,0.0,0.0,6.67,6.67,0.8782,161.28,True,0,0,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R23,C3,8.25,7.71,-0.54,0.0,0.0,0.0,0.0,0.0,0.0,0.9467,66.73,True,1,1,0,15
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R24,C0,16.23,16.79,0.56,0.0,0.0,28.57,0.0,14.29,42.86,0.7764,42.55,True,0,0,0,7
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R24,C1,16.23,18.28,2.05,0.0,42.86,28.57,0.0,14.29,71.43,0.7699,39.32,True,0,0,0,7
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R24,C2,16.23,17.32,1.09,0.0,0.0,0.0,0.0,28.57,28.57,0.7455,64.88,True,0,0,0,7
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R24,C3,16.23,16.51,0.28,0.0,0.0,0.0,0.0,0.0,0.0,0.9517,30.68,True,0,0,0,7
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R25,C0,30.29,31.58,1.29,0.0,0.0,7.69,0.0,7.69,15.38,0.8268,75.06,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R25,C1,30.29,31.46,1.17,0.0,0.0,15.38,0.0,0.0,15.38,0.8482,65.42,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R25,C2,30.29,31.37,1.08,0.0,0.0,7.69,0.0,0.0,7.69,0.8574,121.14,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R25,C3,30.29,30.42,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.5085,41.2,True,0,0,0,13
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R26,C0,7.7,9.01,1.31,0.0,0.0,0.0,0.0,0.0,0.0,0.7756,26.54,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R26,C1,7.7,10.61,2.91,0.0,0.0,33.33,0.0,0.0,33.33,0.8032,20.76,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R26,C2,7.7,8.09,0.39,0.0,0.0,0.0,0.0,0.0,0.0,0.871,34.54,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R26,C3,7.7,7.8,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.8639,13.98,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R27,C0,12.29,13.4,1.11,0.0,0.0,10.0,0.0,0.0,10.0,0.7219,49.52,True,0,0,0,10
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R27,C1,12.29,14.76,2.47,0.0,0.0,30.0,0.0,10.0,30.0,0.7811,50.8,True,0,0,0,10
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R27,C2,12.29,14.42,2.13,0.0,0.0,0.0,0.0,0.0,0.0,0.659,77.18,True,0,0,0,10
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R27,C3,12.29,12.23,-0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.983,38.15,True,0,0,0,10
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R28,C0,14.31,15.05,0.74,0.0,0.0,25.0,0.0,8.33,33.33,0.7758,73.14,True,0,0,0,12
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R28,C1,14.31,15.24,0.93,0.0,100.0,25.0,0.0,8.33,100.0,0.7231,63.36,True,0,0,0,12
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R28,C2,14.31,14.82,0.51,0.0,0.0,16.67,0.0,0.0,16.67,0.8438,104.24,True,0,0,0,12
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R28,C3,14.31,14.81,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.9573,46.48,True,0,0,0,12
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R29,C0,25.94,27.85,1.91,4.76,0.0,7.14,7.14,0.0,14.29,0.7947,78.08,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R29,C1,25.94,26.82,0.88,4.76,100.0,7.14,7.14,0.0,100.0,0.7353,72.74,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R29,C2,25.94,28.06,2.12,4.76,0.0,14.29,7.14,7.14,28.57,0.8445,118.73,True,0,0,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R29,C3,25.94,25.56,-0.38,0.0,0.0,0.0,0.0,0.0,0.0,0.8888,65.29,True,1,3,0,14
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R30,C0,17.86,18.23,0.37,0.0,0.0,16.67,0.0,0.0,16.67,0.7294,38.74,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R30,C1,17.86,18.05,0.19,0.0,66.67,33.33,0.0,0.0,83.33,0.7063,30.63,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R30,C2,17.86,18.23,0.37,0.0,0.0,0.0,0.0,0.0,0.0,0.7947,57.1,True,0,0,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R30,C3,17.86,18.02,0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.8579,28.1,True,1,1,0,6
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R31,C0,26.41,25.63,-0.78,0.0,0.0,33.33,0.0,0.0,33.33,0.745,19.49,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R31,C1,26.41,26.78,0.37,0.0,33.33,66.67,0.0,0.0,66.67,0.7293,17.91,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R31,C2,26.41,25.96,-0.45,0.0,0.0,33.33,0.0,0.0,33.33,0.8403,25.38,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R31,C3,26.41,26.4,-0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.8761,12.61,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R32,C0,27.39,27.72,0.33,0.0,0.0,66.67,0.0,0.0,66.67,0.7965,19.84,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R32,C1,27.39,27.25,-0.14,0.0,100.0,33.33,0.0,0.0,100.0,0.7715,18.3,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R32,C2,27.39,27.36,-0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.8148,27.25,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R32,C3,27.39,27.4,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.9044,13.12,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R33,C0,19.13,20.58,1.45,0.0,0.0,0.0,0.0,0.0,0.0,0.6696,19.4,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R33,C1,19.13,32.55,13.42,17.65,100.0,66.67,100.0,66.67,100.0,0.3394,18.34,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R33,C2,19.13,20.06,0.93,0.0,0.0,0.0,0.0,33.33,33.33,0.7463,25.82,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R33,C3,19.13,19.19,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.7459,13.06,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R34,C0,19.52,22.47,2.95,5.26,0.0,33.33,33.33,0.0,66.67,0.6994,20.44,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R34,C1,19.52,21.35,1.83,0.0,0.0,66.67,0.0,0.0,66.67,0.7677,19.21,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R34,C2,19.52,19.51,-0.01,0.0,0.0,33.33,0.0,0.0,33.33,0.8232,24.86,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R34,C3,19.52,19.49,-0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.9302,11.64,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R35,C0,27.97,33.32,5.35,0.0,0.0,0.0,0.0,0.0,0.0,0.5968,19.64,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R35,C1,27.97,27.38,-0.59,0.0,100.0,66.67,0.0,0.0,100.0,0.7248,18.17,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R35,C2,27.97,28.96,0.99,0.0,0.0,0.0,0.0,0.0,0.0,0.7123,25.57,True,0,0,0,3
+local_phi4_14b,Phi-4-14B (4-bit),Local T4 GPU,R35,C3,27.97,28.07,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.9697,11.8,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R01,C0,17.6,18.1,0.5,0.0,0.0,12.5,0.0,0.0,12.5,0.6038,78.01,True,0,0,0,8
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R01,C1,17.6,18.12,0.52,0.0,0.0,0.0,0.0,0.0,0.0,0.6775,83.69,True,0,0,0,8
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R01,C2,17.6,17.53,-0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.7899,102.19,True,0,0,0,8
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R01,C3,17.6,17.8,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.8131,60.69,True,0,0,0,8
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R02,C0,26.66,26.77,0.11,0.0,0.0,14.29,0.0,0.0,14.29,0.7025,137.26,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R02,C1,26.66,26.89,0.23,0.0,14.29,21.43,0.0,0.0,35.71,0.7559,132.69,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R02,C2,26.66,26.83,0.17,0.0,0.0,7.14,0.0,0.0,7.14,0.8891,172.3,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R02,C3,26.66,26.69,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.9287,114.73,True,1,1,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R03,C0,35.81,37.08,1.27,0.0,0.0,28.57,0.0,14.29,42.86,0.7704,88.68,True,0,0,0,7
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R03,C1,35.81,37.3,1.49,0.0,0.0,42.86,0.0,14.29,57.14,0.8257,84.35,True,0,0,0,7
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R03,C2,35.81,36.1,0.29,0.0,0.0,14.29,0.0,14.29,28.57,0.9165,138.84,True,0,0,0,7
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R03,C3,35.81,35.9,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.9503,73.05,True,0,0,0,7
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R04,C0,35.14,35.43,0.29,0.0,7.14,28.57,0.0,0.0,35.71,0.7064,147.05,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R04,C1,35.14,35.72,0.58,0.0,14.29,28.57,0.0,0.0,35.71,0.6755,135.93,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R04,C2,35.14,38.31,3.17,5.879999999999999,0.0,7.14,7.14,0.0,14.29,0.8827,197.95,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R04,C3,35.14,34.92,-0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.8986,113.34,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R05,C0,20.85,22.84,1.99,0.0,0.0,20.0,0.0,0.0,20.0,0.8206,55.9,True,0,0,0,5
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R05,C1,20.85,24.55,3.7,3.0299999999999994,0.0,40.0,20.0,0.0,40.0,0.7407,60.36,True,0,0,0,5
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R05,C2,20.85,21.03,0.18,0.0,0.0,0.0,0.0,0.0,0.0,0.948,73.13,True,0,0,0,5
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R05,C3,20.85,19.34,-1.51,0.0,0.0,0.0,0.0,0.0,0.0,0.969,45.62,True,0,0,0,5
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R06,C0,16.13,16.05,-0.08,0.0,8.33,16.67,0.0,0.0,25.0,0.6909,121.91,True,0,0,0,12
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R06,C1,16.13,15.97,-0.16,0.0,16.67,25.0,0.0,16.67,33.33,0.608,127.82,True,0,0,0,12
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R06,C2,16.13,16.2,0.07,0.0,0.0,8.33,0.0,0.0,8.33,0.8574,168.66,True,0,0,0,12
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R06,C3,16.13,15.88,-0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.8523,100.55,True,0,0,0,12
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R07,C0,22.22,23.54,1.32,0.0,0.0,7.69,0.0,7.69,15.38,0.5785,118.88,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R07,C1,22.22,23.35,1.13,0.0,7.69,0.0,0.0,7.69,15.38,0.5975,125.99,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R07,C2,22.22,22.93,0.71,0.0,0.0,7.69,0.0,7.69,15.38,0.7155,162.94,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R07,C3,22.22,22.29,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.814,107.65,True,1,1,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R08,C0,20.26,20.06,-0.2,0.0,0.0,13.33,0.0,0.0,13.33,0.7099,143.96,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R08,C1,20.26,22.08,1.82,4.760000000000002,0.0,6.67,6.67,6.67,20.0,0.7076,143.6,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R08,C2,20.26,20.54,0.28,0.0,0.0,0.0,0.0,0.0,0.0,0.8395,210.99,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R08,C3,20.26,19.89,-0.37,0.0,0.0,0.0,0.0,0.0,0.0,0.8689,121.92,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R09,C0,22.74,23.2,0.46,0.0,0.0,18.18,0.0,0.0,18.18,0.6596,113.44,True,0,0,0,11
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R09,C1,22.74,23.55,0.81,0.0,27.27,36.36,0.0,0.0,45.45,0.6837,122.56,True,0,0,0,11
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R09,C2,22.74,23.03,0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.8464,138.21,True,0,0,0,11
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R09,C3,22.74,22.99,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.9178,87.18,True,0,0,0,11
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R10,C0,32.94,32.0,-0.94,0.0,23.08,15.38,0.0,15.38,38.46,0.6813,128.42,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R10,C1,32.94,32.24,-0.7,0.0,30.77,15.38,0.0,15.38,38.46,0.7123,133.92,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R10,C2,32.94,34.05,1.11,0.0,15.38,0.0,0.0,15.38,15.38,0.9206,180.5,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R10,C3,32.94,31.94,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9476,128.95,True,1,2,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R11,C0,17.37,17.21,-0.16,0.0,0.0,16.67,0.0,0.0,16.67,0.5357,61.11,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R11,C1,17.37,17.47,0.1,0.0,33.33,50.0,0.0,0.0,66.67,0.5601,64.38,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R11,C2,17.37,17.37,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7932,72.51,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R11,C3,17.37,17.5,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.9725,43.06,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R12,C0,19.35,19.24,-0.11,0.0,0.0,40.0,0.0,13.33,53.33,0.7842,151.89,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R12,C1,19.35,18.96,-0.39,0.0,6.67,20.0,0.0,6.67,33.33,0.7777,160.23,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R12,C2,19.35,19.29,-0.06,0.0,0.0,13.33,0.0,0.0,13.33,0.8976,228.27,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R12,C3,19.35,19.42,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.912,130.16,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R13,C0,13.06,13.19,0.13,0.0,0.0,16.67,0.0,33.33,50.0,0.7557,65.1,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R13,C1,13.06,12.6,-0.46,0.0,50.0,50.0,0.0,33.33,83.33,0.7172,67.78,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R13,C2,13.06,12.46,-0.6,0.0,0.0,0.0,0.0,33.33,33.33,0.8917,84.2,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R13,C3,13.06,12.07,-0.99,0.0,0.0,0.0,0.0,0.0,0.0,0.9149,69.87,True,1,2,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R14,C0,22.05,22.93,0.88,0.0,6.67,46.67,0.0,6.67,53.33,0.6762,158.02,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R14,C1,22.05,23.01,0.96,0.0,6.67,26.67,0.0,6.67,33.33,0.6905,149.95,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R14,C2,22.05,22.36,0.31,0.0,0.0,13.33,0.0,13.33,26.67,0.849,216.24,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R14,C3,22.05,22.12,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.9128,149.88,True,1,2,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R15,C0,16.96,20.3,3.34,6.25,0.0,0.0,20.0,0.0,20.0,0.7238,51.99,True,0,0,0,5
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R15,C1,16.96,17.26,0.3,0.0,20.0,40.0,0.0,0.0,60.0,0.5489,57.8,True,0,0,0,5
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R15,C2,16.96,19.69,2.73,6.25,0.0,0.0,20.0,0.0,20.0,0.891,62.8,True,0,0,0,5
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R15,C3,16.96,16.99,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.9055,52.5,True,1,1,0,5
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R16,C0,24.18,24.06,-0.12,0.0,0.0,33.33,0.0,0.0,33.33,0.5249,36.39,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R16,C1,24.18,24.12,-0.06,0.0,100.0,66.67,0.0,0.0,100.0,0.5302,38.76,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R16,C2,24.18,26.49,2.31,5.0,0.0,0.0,33.33,0.0,33.33,0.775,42.73,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R16,C3,24.18,24.1,-0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.7539,26.93,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R17,C0,23.46,24.44,0.98,0.0,0.0,25.0,0.0,0.0,25.0,0.6159,91.29,True,0,0,0,8
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R17,C1,23.46,23.76,0.3,0.0,25.0,37.5,0.0,0.0,50.0,0.6423,89.94,True,0,0,0,8
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R17,C2,23.46,23.91,0.45,0.0,0.0,0.0,0.0,0.0,0.0,0.7856,120.36,True,0,0,0,8
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R17,C3,23.46,23.41,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.8982,68.36,True,0,0,0,8
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R18,C0,27.27,27.46,0.19,0.0,0.0,18.18,0.0,0.0,18.18,0.6667,105.46,True,0,0,0,11
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R18,C1,27.27,27.47,0.2,0.0,9.09,18.18,0.0,0.0,27.27,0.6248,114.42,True,0,0,0,11
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R18,C2,27.27,27.31,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.815,139.98,True,0,0,0,11
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R18,C3,27.27,27.35,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.8139,82.82,True,0,0,0,11
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R19,C0,27.73,34.85,7.12,14.280000000000001,0.0,0.0,13.33,0.0,13.33,0.7441,151.25,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R19,C1,27.73,31.37,3.64,7.140000000000001,6.67,20.0,6.67,0.0,33.33,0.7389,155.11,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R19,C2,27.73,28.89,1.16,0.0,0.0,0.0,0.0,0.0,0.0,0.8153,224.56,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R19,C3,27.73,27.93,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.9107,145.01,True,1,1,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R20,C0,27.28,28.39,1.11,0.0,6.67,13.33,0.0,0.0,20.0,0.8307,161.42,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R20,C1,27.28,25.99,-1.29,-3.570000000000001,20.0,13.33,0.0,0.0,26.67,0.7017,151.35,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R20,C2,27.28,25.19,-2.09,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.84,194.48,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R20,C3,27.28,24.73,-2.55,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.85,116.56,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R21,C0,16.48,18.35,1.87,0.0,0.0,25.0,0.0,0.0,25.0,0.59,49.74,True,0,0,0,4
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R21,C1,16.48,20.83,4.35,3.33,25.0,50.0,25.0,0.0,75.0,0.5458,45.5,True,0,0,0,4
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R21,C2,16.48,16.31,-0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.8225,49.98,True,0,0,0,4
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R21,C3,16.48,16.76,0.28,0.0,0.0,0.0,0.0,0.0,0.0,0.8408,31.02,True,0,0,0,4
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R22,C0,14.14,18.03,3.89,7.1499999999999995,0.0,75.0,25.0,0.0,100.0,0.6555,50.45,True,0,0,0,4
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R22,C1,14.14,18.11,3.97,7.1499999999999995,0.0,50.0,25.0,0.0,75.0,0.6365,52.16,True,0,0,0,4
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R22,C2,14.14,14.15,0.01,0.0,0.0,25.0,0.0,0.0,25.0,0.8303,57.74,True,0,0,0,4
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R22,C3,14.14,14.12,-0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.9052,46.11,True,1,1,0,4
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R23,C0,8.25,10.21,1.96,0.0,0.0,13.33,0.0,6.67,13.33,0.7175,151.07,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R23,C1,8.25,10.45,2.2,0.0,0.0,40.0,0.0,6.67,46.67,0.7777,158.09,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R23,C2,8.25,7.6,-0.65,0.0,0.0,0.0,0.0,6.67,6.67,0.9193,216.42,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R23,C3,8.25,7.63,-0.62,0.0,0.0,0.0,0.0,0.0,0.0,0.9465,128.49,True,0,0,0,15
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R24,C0,16.23,17.03,0.8,0.0,0.0,42.86,0.0,14.29,42.86,0.694,77.95,True,0,0,0,7
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R24,C1,16.23,15.79,-0.44,0.0,0.0,57.14,0.0,0.0,57.14,0.7023,77.98,True,0,0,0,7
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R24,C2,16.23,16.45,0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.8828,103.23,True,0,0,0,7
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R24,C3,16.23,16.46,0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.9372,63.08,True,0,0,0,7
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R25,C0,30.29,31.66,1.37,0.0,7.69,0.0,0.0,0.0,7.69,0.7335,132.13,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R25,C1,30.29,30.65,0.36,0.0,15.38,7.69,0.0,0.0,23.08,0.6509,136.72,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R25,C2,30.29,31.85,1.56,0.0,0.0,0.0,0.0,0.0,0.0,0.8981,180.71,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R25,C3,30.29,30.99,0.7,0.0,0.0,0.0,0.0,0.0,0.0,0.9388,109.51,True,0,0,0,13
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R26,C0,7.7,9.82,2.12,0.0,0.0,33.33,0.0,0.0,33.33,0.6899,41.18,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R26,C1,7.7,10.07,2.37,0.0,66.67,33.33,0.0,0.0,66.67,0.6982,38.73,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R26,C2,7.7,7.65,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.797,44.23,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R26,C3,7.7,8.11,0.41,0.0,0.0,0.0,0.0,0.0,0.0,0.8921,29.65,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R27,C0,12.29,15.38,3.09,0.0,0.0,10.0,0.0,0.0,10.0,0.6479,100.93,True,0,0,0,10
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R27,C1,12.29,15.88,3.59,0.0,0.0,30.0,0.0,0.0,30.0,0.6282,105.88,True,0,0,0,10
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R27,C2,12.29,15.78,3.49,0.0,0.0,0.0,0.0,0.0,0.0,0.7677,132.5,True,0,0,0,10
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R27,C3,12.29,12.5,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.9092,78.33,True,0,0,0,10
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R28,C0,14.31,16.05,1.74,0.0,0.0,41.67,0.0,8.33,50.0,0.6572,121.25,True,0,0,0,12
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R28,C1,14.31,14.9,0.59,0.0,0.0,16.67,0.0,8.33,25.0,0.6974,125.89,True,0,0,0,12
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R28,C2,14.31,15.02,0.71,0.0,0.0,0.0,0.0,0.0,0.0,0.9132,160.61,True,0,0,0,12
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R28,C3,14.31,14.81,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.9546,96.96,True,0,0,0,12
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R29,C0,25.94,29.82,3.88,9.52,7.14,0.0,14.29,0.0,21.43,0.7012,142.12,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R29,C1,25.94,24.48,-1.46,0.0,21.43,0.0,0.0,0.0,21.43,0.6774,137.65,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R29,C2,25.94,28.51,2.57,4.76,0.0,0.0,7.14,0.0,7.14,0.8731,181.64,True,0,0,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R29,C3,25.94,26.43,0.49,0.0,0.0,0.0,0.0,0.0,0.0,0.9036,121.98,True,1,1,0,14
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R30,C0,17.86,18.45,0.59,0.0,0.0,16.67,0.0,0.0,16.67,0.6477,61.93,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R30,C1,17.86,18.63,0.77,0.0,33.33,16.67,0.0,0.0,50.0,0.6305,61.94,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R30,C2,17.86,17.89,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.6905,80.55,True,0,0,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R30,C3,17.86,18.74,0.88,0.0,0.0,0.0,0.0,0.0,0.0,0.8337,63.35,True,1,2,0,6
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R31,C0,26.41,24.82,-1.59,0.0,0.0,33.33,0.0,0.0,33.33,0.7105,37.2,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R31,C1,26.41,29.11,2.7,7.140000000000001,66.67,33.33,33.33,0.0,66.67,0.6444,37.31,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R31,C2,26.41,26.5,0.09,0.0,0.0,33.33,0.0,0.0,33.33,0.9031,41.0,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R31,C3,26.41,26.53,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.9221,25.18,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R32,C0,27.39,27.42,0.03,0.0,0.0,100.0,0.0,0.0,100.0,0.7464,38.99,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R32,C1,27.39,27.34,-0.05,0.0,100.0,33.33,0.0,0.0,100.0,0.7021,38.6,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R32,C2,27.39,27.5,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.9344,47.59,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R32,C3,27.39,27.34,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.8913,27.28,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R33,C0,19.13,20.58,1.45,0.0,0.0,33.33,0.0,0.0,33.33,0.5659,34.81,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R33,C1,19.13,21.81,2.68,5.88,0.0,33.33,33.33,0.0,66.67,0.5771,34.94,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R33,C2,19.13,19.52,0.39,0.0,0.0,0.0,0.0,33.33,33.33,0.7252,43.25,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R33,C3,19.13,19.72,0.59,0.0,0.0,0.0,0.0,0.0,0.0,0.7983,25.61,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R34,C0,19.52,21.83,2.31,0.0,0.0,66.67,0.0,0.0,66.67,0.706,43.97,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R34,C1,19.52,26.82,7.3,5.26,100.0,66.67,33.33,0.0,100.0,0.7267,43.05,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R34,C2,19.52,20.74,1.22,0.0,0.0,33.33,0.0,0.0,33.33,0.8285,45.23,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R34,C3,19.52,19.47,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.9412,24.7,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R35,C0,27.97,30.81,2.84,0.0,0.0,33.33,0.0,0.0,33.33,0.6442,36.43,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R35,C1,27.97,31.6,3.63,0.0,33.33,66.67,0.0,0.0,66.67,0.6674,36.5,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R35,C2,27.97,27.74,-0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.7971,39.82,True,0,0,0,3
+local_gemma4_12b,Gemma-4-12B (4-bit),Local T4 GPU,R35,C3,27.97,28.3,0.33,0.0,0.0,0.0,0.0,0.0,0.0,0.9799,24.38,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R01,C0,17.6,17.68,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.7458,49.91,True,0,0,0,8
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R01,C1,17.6,17.85,0.25,0.0,37.5,12.5,0.0,0.0,50.0,0.6999,51.64,True,0,0,0,8
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R01,C2,17.6,17.51,-0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.8341,59.53,True,0,0,0,8
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R01,C3,17.6,17.56,-0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.8965,36.0,True,0,0,0,8
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R02,C0,26.66,26.68,0.02,0.0,0.0,7.14,0.0,0.0,7.14,0.8152,69.61,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R02,C1,26.66,26.5,-0.16,0.0,28.57,28.57,0.0,0.0,57.14,0.8021,87.11,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R02,C2,26.66,27.08,0.42,0.0,0.0,0.0,0.0,0.0,0.0,0.9276,115.71,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R02,C3,26.66,26.61,-0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.9399,55.79,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R03,C0,35.81,36.44,0.63,0.0,0.0,42.86,0.0,14.29,57.14,0.8522,51.97,True,0,0,0,7
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R03,C1,35.81,36.67,0.86,0.0,0.0,42.86,0.0,14.29,57.14,0.8244,57.03,True,0,0,0,7
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R03,C2,35.81,36.44,0.63,0.0,0.0,14.29,0.0,14.29,28.57,0.9216,89.12,True,0,0,0,7
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R03,C3,35.81,35.87,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.9853,58.9,True,1,1,0,7
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R04,C0,35.14,35.3,0.16,0.0,0.0,7.14,0.0,0.0,7.14,0.8081,74.78,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R04,C1,35.14,35.95,0.81,0.0,0.0,14.29,0.0,0.0,14.29,0.7516,79.35,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R04,C2,35.14,35.07,-0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.9275,123.73,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R04,C3,35.14,34.88,-0.26,0.0,0.0,0.0,0.0,0.0,0.0,0.8903,60.04,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R05,C0,20.85,20.63,-0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.8693,35.55,True,0,0,0,5
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R05,C1,20.85,21.75,0.9,0.0,80.0,40.0,0.0,20.0,100.0,0.8511,39.4,True,0,0,0,5
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R05,C2,20.85,20.47,-0.38,0.0,0.0,0.0,0.0,0.0,0.0,0.9358,46.98,True,0,0,0,5
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R05,C3,20.85,19.16,-1.69,0.0,0.0,0.0,0.0,0.0,0.0,0.9516,25.69,True,0,0,0,5
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R06,C0,16.13,16.38,0.25,0.0,0.0,8.33,0.0,0.0,8.33,0.7499,75.85,True,0,0,0,12
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R06,C1,16.13,16.6,0.47,0.0,0.0,33.33,0.0,0.0,33.33,0.7593,80.51,True,0,0,0,12
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R06,C2,16.13,16.26,0.13,0.0,0.0,0.0,0.0,0.0,0.0,0.8558,110.73,True,0,0,0,12
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R06,C3,16.13,16.2,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.8741,64.53,True,0,0,0,12
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R07,C0,22.22,23.12,0.9,0.0,7.69,0.0,0.0,7.69,15.38,0.6796,67.24,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R07,C1,22.22,22.79,0.57,0.0,7.69,0.0,0.0,7.69,15.38,0.6974,71.85,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R07,C2,22.22,22.55,0.33,0.0,0.0,0.0,0.0,7.69,7.69,0.7771,102.73,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R07,C3,22.22,22.06,-0.16,0.0,0.0,0.0,0.0,0.0,0.0,0.8319,59.2,True,1,1,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R08,C0,20.26,20.37,0.11,0.0,0.0,0.0,0.0,6.67,6.67,0.791,92.73,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R08,C1,20.26,27.43,7.17,14.280000000000001,0.0,13.33,26.67,6.67,40.0,0.7566,94.51,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R08,C2,20.26,20.34,0.08,0.0,0.0,0.0,0.0,6.67,6.67,0.8479,134.24,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R08,C3,20.26,20.47,0.21,0.0,0.0,0.0,0.0,0.0,0.0,0.907,79.68,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R09,C0,22.74,23.23,0.49,0.0,0.0,0.0,0.0,0.0,0.0,0.6778,69.31,True,0,0,0,11
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R09,C1,22.74,23.34,0.6,0.0,18.18,27.27,0.0,0.0,45.45,0.7444,61.42,True,0,0,0,11
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R09,C2,22.74,23.0,0.26,0.0,0.0,0.0,0.0,0.0,0.0,0.9176,86.78,True,0,0,0,11
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R09,C3,22.74,22.91,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.9376,51.38,True,0,0,0,11
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R10,C0,32.94,33.29,0.35,0.0,15.38,0.0,0.0,15.38,15.38,0.7893,77.53,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R10,C1,32.94,32.95,0.01,0.0,15.38,7.69,0.0,15.38,23.08,0.8,78.7,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R10,C2,32.94,33.77,0.83,0.0,15.38,0.0,0.0,15.38,15.38,0.9046,109.04,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R10,C3,32.94,33.25,0.31,0.0,0.0,0.0,0.0,0.0,0.0,0.9177,53.91,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R11,C0,17.37,17.54,0.17,0.0,0.0,16.67,0.0,0.0,16.67,0.7187,36.51,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R11,C1,17.37,17.93,0.56,0.0,0.0,16.67,0.0,0.0,16.67,0.6509,33.82,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R11,C2,17.37,17.51,0.14,0.0,0.0,0.0,0.0,0.0,0.0,0.8516,42.11,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R11,C3,17.37,17.48,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.9069,25.62,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R12,C0,19.35,19.16,-0.19,0.0,0.0,13.33,0.0,0.0,13.33,0.8411,92.29,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R12,C1,19.35,21.9,2.55,6.25,0.0,33.33,6.67,6.67,40.0,0.8504,83.06,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R12,C2,19.35,19.45,0.1,0.0,0.0,6.67,0.0,0.0,6.67,0.9187,156.37,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R12,C3,19.35,19.46,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.9516,89.52,True,1,1,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R13,C0,13.06,11.73,-1.33,0.0,0.0,0.0,0.0,33.33,33.33,0.8135,40.05,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R13,C1,13.06,12.99,-0.07,0.0,83.33,33.33,0.0,33.33,100.0,0.7201,43.1,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R13,C2,13.06,11.67,-1.39,0.0,0.0,0.0,0.0,33.33,33.33,0.8939,51.33,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R13,C3,13.06,11.84,-1.22,0.0,0.0,0.0,0.0,0.0,0.0,0.9407,56.27,True,2,0,2,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R14,C0,22.05,23.08,1.03,0.0,6.67,13.33,0.0,20.0,33.33,0.765,98.58,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R14,C1,22.05,25.13,3.08,4.760000000000002,0.0,33.33,6.67,26.67,46.67,0.7604,95.62,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R14,C2,22.05,22.33,0.28,0.0,0.0,13.33,0.0,20.0,33.33,0.836,138.64,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R14,C3,22.05,22.14,0.09,0.0,0.0,0.0,0.0,0.0,0.0,0.924,103.41,True,2,1,1,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R15,C0,16.96,19.88,2.92,6.25,0.0,20.0,20.0,0.0,40.0,0.7796,32.61,True,0,0,0,5
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R15,C1,16.96,20.09,3.13,6.25,20.0,60.0,20.0,0.0,100.0,0.7724,32.79,True,0,0,0,5
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R15,C2,16.96,19.91,2.95,6.25,0.0,0.0,20.0,0.0,20.0,0.8548,39.21,True,0,0,0,5
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R15,C3,16.96,17.37,0.41,0.0,0.0,0.0,0.0,0.0,0.0,0.8767,32.85,True,1,1,0,5
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R16,C0,24.18,23.86,-0.32,0.0,0.0,0.0,0.0,0.0,0.0,0.6206,22.03,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R16,C1,24.18,24.1,-0.08,0.0,100.0,66.67,0.0,0.0,100.0,0.5764,24.56,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R16,C2,24.18,24.1,-0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.7924,25.98,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R16,C3,24.18,24.11,-0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.8284,15.79,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R17,C0,23.46,24.1,0.64,0.0,0.0,12.5,0.0,0.0,12.5,0.7013,52.18,True,0,0,0,8
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R17,C1,23.46,23.95,0.49,0.0,0.0,12.5,0.0,0.0,12.5,0.685,54.53,True,0,0,0,8
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R17,C2,23.46,23.61,0.15,0.0,0.0,0.0,0.0,0.0,0.0,0.8359,79.92,True,0,0,0,8
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R17,C3,23.46,23.29,-0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.8945,46.08,True,0,0,0,8
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R18,C0,27.27,27.45,0.18,0.0,0.0,9.09,0.0,0.0,9.09,0.6966,72.57,True,0,0,0,11
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R18,C1,27.27,27.42,0.15,0.0,9.09,9.09,0.0,0.0,18.18,0.712,72.81,True,0,0,0,11
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R18,C2,27.27,27.4,0.13,0.0,0.0,27.27,0.0,0.0,27.27,0.8452,92.69,True,0,0,0,11
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R18,C3,27.27,27.26,-0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.7726,67.49,True,1,3,0,11
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R19,C0,27.73,31.93,4.2,7.140000000000001,0.0,13.33,6.67,0.0,20.0,0.8179,96.32,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R19,C1,27.73,34.8,7.07,14.280000000000001,93.33,20.0,20.0,0.0,100.0,0.7075,102.33,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R19,C2,27.73,27.95,0.22,0.0,0.0,6.67,0.0,0.0,6.67,0.8962,146.77,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R19,C3,27.73,27.77,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.928,85.62,True,2,0,1,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R20,C0,27.28,25.12,-2.16,-3.570000000000001,0.0,6.67,0.0,0.0,6.67,0.7343,93.79,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R20,C1,27.28,24.45,-2.83,-3.570000000000001,53.33,6.67,0.0,0.0,60.0,0.7329,91.94,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R20,C2,27.28,25.25,-2.03,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8708,124.02,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R20,C3,27.28,24.82,-2.46,-3.570000000000001,0.0,0.0,0.0,0.0,0.0,0.8721,71.37,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R21,C0,16.48,16.48,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,27.16,False,0,0,0,4
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R21,C1,16.48,16.79,0.31,0.0,0.0,0.0,0.0,0.0,0.0,0.6801,25.63,True,0,0,0,4
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R21,C2,16.48,16.37,-0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.7771,32.06,True,0,0,0,4
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R21,C3,16.48,16.76,0.28,0.0,0.0,0.0,0.0,0.0,0.0,0.8838,18.87,True,0,0,0,4
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R22,C0,14.14,14.35,0.21,0.0,0.0,25.0,0.0,0.0,25.0,0.6879,32.75,True,0,0,0,4
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R22,C1,14.14,14.53,0.39,0.0,50.0,50.0,0.0,25.0,75.0,0.6249,31.34,True,0,0,0,4
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R22,C2,14.14,14.17,0.03,0.0,0.0,0.0,0.0,25.0,25.0,0.7945,36.61,True,0,0,0,4
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R22,C3,14.14,14.14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8892,20.17,True,0,0,0,4
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R23,C0,8.25,9.92,1.67,0.0,0.0,0.0,0.0,6.67,6.67,0.8328,83.51,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R23,C1,8.25,10.04,1.79,0.0,93.33,6.67,0.0,6.67,100.0,0.8279,95.12,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R23,C2,8.25,7.83,-0.42,0.0,0.0,0.0,0.0,0.0,0.0,0.9268,135.69,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R23,C3,8.25,8.68,0.43,0.0,0.0,0.0,0.0,0.0,0.0,0.9843,69.13,True,0,0,0,15
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R24,C0,16.23,16.4,0.17,0.0,0.0,14.29,0.0,14.29,28.57,0.765,43.59,True,0,0,0,7
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R24,C1,16.23,15.34,-0.89,0.0,14.29,42.86,0.0,0.0,42.86,0.8255,43.79,True,0,0,0,7
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R24,C2,16.23,16.17,-0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.8869,63.34,True,0,0,0,7
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R24,C3,16.23,16.35,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.8956,35.31,True,0,0,0,7
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R25,C0,30.29,31.28,0.99,0.0,0.0,23.08,0.0,0.0,23.08,0.7531,69.09,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R25,C1,30.29,30.98,0.69,0.0,0.0,23.08,0.0,0.0,23.08,0.766,76.92,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R25,C2,30.29,30.43,0.14,0.0,0.0,0.0,0.0,0.0,0.0,0.9039,110.97,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R25,C3,30.29,30.52,0.23,0.0,0.0,0.0,0.0,0.0,0.0,0.8628,54.5,True,0,0,0,13
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R26,C0,7.7,9.53,1.83,0.0,0.0,0.0,0.0,0.0,0.0,0.7665,24.5,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R26,C1,7.7,9.4,1.7,0.0,0.0,33.33,0.0,0.0,33.33,0.7368,22.19,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R26,C2,7.7,7.48,-0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.7972,30.09,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R26,C3,7.7,7.92,0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.819,17.68,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R27,C0,12.29,15.31,3.02,0.0,0.0,0.0,0.0,0.0,0.0,0.7599,60.0,True,0,0,0,10
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R27,C1,12.29,14.3,2.01,0.0,0.0,20.0,0.0,0.0,20.0,0.7507,65.11,True,0,0,0,10
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R27,C2,12.29,13.7,1.41,0.0,0.0,0.0,0.0,0.0,0.0,0.8728,85.02,True,0,0,0,10
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R27,C3,12.29,12.23,-0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.9832,47.68,True,0,0,0,10
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R28,C0,14.31,15.58,1.27,0.0,0.0,16.67,0.0,8.33,25.0,0.802,73.1,True,0,0,0,12
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R28,C1,14.31,15.28,0.97,0.0,83.33,25.0,0.0,8.33,91.67,0.7322,77.88,True,0,0,0,12
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R28,C2,14.31,14.93,0.62,0.0,0.0,8.33,0.0,0.0,8.33,0.8405,98.37,True,0,0,0,12
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R28,C3,14.31,14.81,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.958,50.55,True,0,0,0,12
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R29,C0,25.94,25.89,-0.05,0.0,0.0,7.14,0.0,0.0,7.14,0.6959,72.0,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R29,C1,25.94,25.13,-0.81,0.0,57.14,28.57,0.0,0.0,71.43,0.7413,79.11,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R29,C2,25.94,25.99,0.05,0.0,0.0,14.29,0.0,0.0,14.29,0.8751,114.14,True,0,0,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R29,C3,25.94,26.11,0.17,0.0,0.0,0.0,0.0,0.0,0.0,0.8885,74.4,True,1,3,0,14
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R30,C0,17.86,18.01,0.15,0.0,0.0,16.67,0.0,0.0,16.67,0.6976,38.2,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R30,C1,17.86,18.38,0.52,0.0,83.33,50.0,0.0,0.0,83.33,0.6845,42.93,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R30,C2,17.86,17.99,0.13,0.0,0.0,16.67,0.0,0.0,16.67,0.802,46.55,True,0,0,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R30,C3,17.86,17.93,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.828,33.1,True,1,1,0,6
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R31,C0,26.41,25.91,-0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.706,20.62,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R31,C1,26.41,25.91,-0.5,0.0,0.0,66.67,0.0,0.0,66.67,0.7211,20.35,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R31,C2,26.41,26.6,0.19,0.0,0.0,0.0,0.0,0.0,0.0,0.8806,26.15,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R31,C3,26.41,26.63,0.22,0.0,0.0,0.0,0.0,0.0,0.0,0.9666,15.78,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R32,C0,27.39,27.83,0.44,0.0,0.0,33.33,0.0,0.0,33.33,0.8452,22.89,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R32,C1,27.39,27.19,-0.2,0.0,66.67,66.67,0.0,0.0,66.67,0.8081,21.97,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R32,C2,27.39,27.34,-0.05,0.0,0.0,33.33,0.0,0.0,33.33,0.8932,30.97,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R32,C3,27.39,27.28,-0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.8735,14.95,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R33,C0,19.13,19.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,22.88,False,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R33,C1,19.13,22.06,2.93,5.88,66.67,33.33,33.33,0.0,100.0,0.6498,21.42,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R33,C2,19.13,19.21,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.7844,26.22,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R33,C3,19.13,19.17,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.7963,14.67,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R34,C0,19.52,19.88,0.36,0.0,0.0,66.67,0.0,0.0,66.67,0.7423,21.92,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R34,C1,19.52,19.52,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,21.22,False,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R34,C2,19.52,19.25,-0.27,0.0,0.0,0.0,0.0,0.0,0.0,0.8312,25.76,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R34,C3,19.52,19.23,-0.29,0.0,0.0,0.0,0.0,0.0,0.0,0.9977,13.32,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R35,C0,27.97,28.3,0.33,0.0,0.0,0.0,0.0,0.0,0.0,0.776,19.52,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R35,C1,27.97,31.31,3.34,0.0,66.67,66.67,0.0,0.0,100.0,0.6923,20.13,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R35,C2,27.97,28.22,0.25,0.0,0.0,0.0,0.0,0.0,0.0,0.9298,22.37,True,0,0,0,3
+local_qwen3_8b,Qwen3-8B (4-bit),Local T4 GPU,R35,C3,27.97,28.16,0.19,0.0,0.0,0.0,0.0,0.0,0.0,1.0,13.95,True,0,0,0,3
